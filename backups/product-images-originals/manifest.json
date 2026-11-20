@@ -1,0 +1,2808 @@
+{
+  "catalog": {
+    "products": [
+      {
+        "id": "itmc-800",
+        "wooId": 217,
+        "name": "Centro de Usinagem ITMC-800",
+        "model": "ITMC-800",
+        "category": "Centro de usinagem CNC",
+        "filter": "itmc",
+        "image": "catalog/35e315584c0370e2.png",
+        "gallery": [
+          "catalog/35e315584c0370e2.png"
+        ],
+        "tag": "LINHA ITMC",
+        "headline": "Linha ITMC",
+        "description": "CARACTERÍSTICAS STANDARD Controle numérico Siemens 808D. Trocador de ferramentas arm type 20 (MCV 650) / 24 posições.",
+        "descriptionFull": "CARACTERÍSTICAS STANDARD Controle numérico Siemens 808D. Trocador de ferramentas arm type 20 (MCV 650) / 24 posições. Eixo árvore BT40. Cooler de refrigeração do eixo árvore. Transportador de cavaco. Sistema completo de refrigeração. Sistema completo de lubrificação. Proteções telescópicas nos eixos XYZ. Luminária de trabalho.",
+        "features": [
+          "Controle numérico Siemens 808D.",
+          "Trocador de ferramentas arm type 20 (MCV 650) / 24 posições.",
+          "Eixo árvore BT40.",
+          "Cooler de refrigeração do eixo árvore.",
+          "Transportador de cavaco.",
+          "Sistema completo de refrigeração.",
+          "Sistema completo de lubrificação.",
+          "Proteções telescópicas nos eixos XYZ.",
+          "Luminária de trabalho."
+        ],
+        "specs": [
+          [
+            "Mesa",
+            "1000X550 mm"
+          ],
+          [
+            "Curso do eixo X",
+            "800 mm"
+          ],
+          [
+            "Curso do eixo Y",
+            "550 mm"
+          ],
+          [
+            "Curso do eixo Z",
+            "550 mm"
+          ],
+          [
+            "Rotação do eixo árvore",
+            "10.000 rpm"
+          ],
+          [
+            "Cone do eixo árvore",
+            "BT40 mm"
+          ],
+          [
+            "Distância do nariz do eixo a superficie da mesa",
+            "110-660 mm"
+          ],
+          [
+            "Distância do centro do eixo árvore a coluna",
+            "600 mm"
+          ],
+          [
+            "Carga máxima sobre a mesa",
+            "750 kg"
+          ],
+          [
+            "Velocidade de avanço rápido dos eixos XY",
+            "36 m/min"
+          ],
+          [
+            "Velocidade de avanço rápido do eixo Z",
+            "36 m/min"
+          ],
+          [
+            "Velocidade de avanço de corte",
+            "0-10.000 m/min"
+          ],
+          [
+            "Posições do trocador de ferramentas",
+            "24 pos"
+          ],
+          [
+            "Movimentos nos 3 eixos",
+            "guias lineares"
+          ],
+          [
+            "Precisão de posicionamento nos eixos XYZ",
+            "0,008 mm"
+          ],
+          [
+            "Precisão de repetibilidade nos eixos XYZ",
+            "0,005 mm"
+          ],
+          [
+            "Peso da máquina",
+            "5500 kg"
+          ],
+          [
+            "Dimensões da máquina",
+            "2800x2350x2900 mm"
+          ]
+        ],
+        "stats": [
+          [
+            "800 mm",
+            "Curso do eixo X"
+          ],
+          [
+            "10.000 rpm",
+            "Rotação do eixo árvore"
+          ],
+          [
+            "1000X550 mm",
+            "Mesa"
+          ]
+        ],
+        "source": "https://intercncmaquinas.com.br/?post_type=product&p=217"
+      },
+      {
+        "id": "itmc-650",
+        "wooId": 218,
+        "name": "Centro de Usinagem ITMC-650",
+        "model": "ITMC-650",
+        "category": "Centro de usinagem CNC",
+        "filter": "itmc",
+        "image": "catalog/a6630b763702f2f8.png",
+        "gallery": [
+          "catalog/a6630b763702f2f8.png",
+          "catalog/4866560f236fb8f0.png",
+          "catalog/1be3ee26b9a14277.png",
+          "catalog/ff98bb5de7423811.png"
+        ],
+        "tag": "LINHA ITMC",
+        "headline": "Linha ITMC",
+        "description": "– Comando Siemens 808 D; – Trocador tipo chapéu 16 posições – Spindle 10.000 RPM; – Eixo arvore BT40; – Transportador de cavaco tipo – parafuso.",
+        "descriptionFull": "– Comando Siemens 808 D; – Trocador tipo chapéu 16 posições – Spindle 10.000 RPM; – Eixo arvore BT40; – Transportador de cavaco tipo – parafuso. – Controle remoto MPG. – Sistema completo de refrigeração; – Sistema completo de lubrificação; – Proteção telescópicas nos Eixos X,Y e Z. – Luminária de trabalho; – Luzes indicadoras de trabalho. Itens opcionais – 4º eixo Okada 160/200/250/300 mm; – Presseter de ferramentas Renishaw; – Apalpador Renishaw; – Comando numérico Fanuc; – Comando numérico Mitsubishi M80A e M80B ; – Spindle direct driver 12000RPM – Refrigeração pelo centro da ferramenta(20bar) – Cooler de refrigeração do eixo árvore. – Transportador tipo esteira – Trocador Arm type 24 posições",
+        "features": [
+          "Comando Siemens 808 D",
+          "Trocador tipo chapéu 16 posições",
+          "Spindle 10.000 RPM",
+          "Eixo arvore BT40",
+          "Transportador de cavaco tipo",
+          "parafuso.",
+          "Controle remoto MPG.",
+          "Sistema completo de refrigeração",
+          "Sistema completo de lubrificação",
+          "Proteção telescópicas nos",
+          "Eixos X,Y e Z.",
+          "Luminária de trabalho",
+          "Luzes indicadoras de trabalho.",
+          "4º eixo Okada 160/200/250/300 mm",
+          "Presseter de ferramentas Renishaw",
+          "Apalpador Renishaw",
+          "Comando numérico Fanuc",
+          "Comando numérico Mitsubishi M80A",
+          "Spindle direct driver 12000RPM",
+          "Refrigeração pelo centro da",
+          "ferramenta(20bar)",
+          "Cooler de refrigeração do",
+          "eixo árvore.",
+          "Transportador tipo esteira",
+          "Trocador Arm type 24 posições"
+        ],
+        "specs": [
+          [
+            "Mesa",
+            "750 x 420 mm"
+          ],
+          [
+            "Curso do eixo X",
+            "650 mm"
+          ],
+          [
+            "Curso do eixo Y",
+            "420 mm"
+          ],
+          [
+            "Curso do eixo Z",
+            "500 mm"
+          ],
+          [
+            "Rotação do eixo árvore",
+            "10000 (OPC Direct 12000) rpm"
+          ],
+          [
+            "Cone do eixo árvore",
+            "BT40 mm"
+          ],
+          [
+            "Distância do nariz do eixo a superfície da mesa",
+            "120-620 mm"
+          ],
+          [
+            "Distância do centro do eixo árvore a coluna",
+            "470 mm"
+          ],
+          [
+            "Carga máxima sobre a mesa",
+            "350 kg"
+          ],
+          [
+            "Velocidade de avanço rápido dos eixos XY",
+            "40 m/min"
+          ],
+          [
+            "Velocidade de avanço rápido do eixo Z",
+            "24 m/min"
+          ],
+          [
+            "Velocidade de avanço de corte",
+            "0-10.000 m/min"
+          ],
+          [
+            "Posições do trocador de ferramentas",
+            "10 hp"
+          ],
+          [
+            "Posições do trocador de ferramentas",
+            "16 chapéu op arm 24 pos"
+          ],
+          [
+            "Movimentos nos 3 eixos",
+            "Guias lineares"
+          ],
+          [
+            "Precisão de posicionamento nos eixos XYZ",
+            "0,008 mm"
+          ],
+          [
+            "Precisão de repetibilidade nos eixos XYZ",
+            "0,005 mm"
+          ],
+          [
+            "Peso da máquina",
+            "4000 kg"
+          ],
+          [
+            "Dimensões da máquina",
+            "2300 x 2200 x 2400 mm"
+          ]
+        ],
+        "stats": [
+          [
+            "650 mm",
+            "Curso do eixo X"
+          ],
+          [
+            "10000 (OPC Direct 12000) rpm",
+            "Rotação do eixo árvore"
+          ],
+          [
+            "750 x 420 mm",
+            "Mesa"
+          ]
+        ],
+        "source": "https://intercncmaquinas.com.br/?post_type=product&p=218"
+      },
+      {
+        "id": "itmc-1100",
+        "wooId": 219,
+        "name": "Centro de Usinagem ITMC-1100",
+        "model": "ITMC-1100",
+        "category": "Centro de usinagem CNC",
+        "filter": "itmc",
+        "image": "catalog/fcf186bfde4a4a25.png",
+        "gallery": [
+          "catalog/fcf186bfde4a4a25.png",
+          "catalog/4866560f236fb8f0.png",
+          "catalog/1be3ee26b9a14277.png"
+        ],
+        "tag": "LINHA ITMC",
+        "headline": "Linha ITMC",
+        "description": "– Comando Siemens 828 D; – Trocador Arm Type 24 posições; – Spindle 10.000 RPM; – Eixo arvore BT40; – Transportador de cavaco tipo – parafuso.",
+        "descriptionFull": "– Comando Siemens 828 D; – Trocador Arm Type 24 posições; – Spindle 10.000 RPM; – Eixo arvore BT40; – Transportador de cavaco tipo – parafuso. – Controle remoto MPG. – Sistema completo de refrigeração; – Sistema completo de lubrificação; – Proteção telescópicas nos Eixos X,Y e Z. – Luminária de trabalho; – Luzes indicadoras de trabalho. Itens opcionais – 4º eixo Okada 160/200/250/300 mm; – Presseter de ferramentas Renishaw; – Apalpador Renishaw; – Comando numérico Fanuc; – Comando numérico Mitsubishi M80A e M80B ; – Spindle direct driver 12000RPM – Refrigeração pelo centro da ferramenta(20bar) – Cooler de refrigeração do eixo árvore. – Transportador tipo esteira",
+        "features": [
+          "Comando Siemens 828 D",
+          "Trocador Arm Type 24 posições",
+          "Spindle 10.000 RPM",
+          "Eixo arvore BT40",
+          "Transportador de cavaco tipo",
+          "parafuso.",
+          "Controle remoto MPG.",
+          "Sistema completo de refrigeração",
+          "Sistema completo de lubrificação",
+          "Proteção telescópicas nos",
+          "Eixos X,Y e Z.",
+          "Luminária de trabalho",
+          "Luzes indicadoras de trabalho.",
+          "4º eixo Okada 160/200/250/300 mm",
+          "Presseter de ferramentas Renishaw",
+          "Apalpador Renishaw",
+          "Comando numérico Fanuc",
+          "Comando numérico Mitsubishi M80A",
+          "Spindle direct driver 12000RPM",
+          "Refrigeração pelo centro da",
+          "ferramenta(20bar)",
+          "Cooler de refrigeração do",
+          "eixo árvore.",
+          "Transportador tipo esteira"
+        ],
+        "specs": [
+          [
+            "Mesa",
+            "1200x600 mm"
+          ],
+          [
+            "Curso do eixo X",
+            "1100 mm"
+          ],
+          [
+            "Curso do eixo Y",
+            "600 mm"
+          ],
+          [
+            "Curso do eixo Z",
+            "600 mm"
+          ],
+          [
+            "Rotação do eixo árvore",
+            "10000 rpm"
+          ],
+          [
+            "Cone do eixo árvore",
+            "BT40 mm"
+          ],
+          [
+            "Distância do nariz do eixo a superfície da mesa",
+            "100-800 mm"
+          ],
+          [
+            "Distância do centro do eixo árvore a coluna",
+            "654 mm"
+          ],
+          [
+            "Carga máxima sobre a mesa",
+            "800 kg"
+          ],
+          [
+            "Velocidade de avanço rápido dos eixos XY",
+            "36 m/min"
+          ],
+          [
+            "Velocidade de avanço rápido do eixo Z",
+            "36 m/min"
+          ],
+          [
+            "Velocidade de avanço de corte",
+            "0-10.000 m/min"
+          ],
+          [
+            "Motor Spindle",
+            "20 hp"
+          ],
+          [
+            "Posições do trocador de ferramentas",
+            "24 pos"
+          ],
+          [
+            "Movimentos nos 3 eixos",
+            "Guias lineares"
+          ],
+          [
+            "Precisão de posicionamento nos eixos XYZ",
+            "0,0008 mm"
+          ],
+          [
+            "Precisão de repetibilidade nos eixos XYZ",
+            "0,0005 mm"
+          ],
+          [
+            "Peso da máquina",
+            "7000 kg"
+          ],
+          [
+            "Dimensões da máquina",
+            "3400 x 2460 x 2960 mm"
+          ]
+        ],
+        "stats": [
+          [
+            "1100 mm",
+            "Curso do eixo X"
+          ],
+          [
+            "10000 rpm",
+            "Rotação do eixo árvore"
+          ],
+          [
+            "1200x600 mm",
+            "Mesa"
+          ]
+        ],
+        "source": "https://intercncmaquinas.com.br/?post_type=product&p=219"
+      },
+      {
+        "id": "itmc-1300",
+        "wooId": 220,
+        "name": "Centro de Usinagem ITMC-1300",
+        "model": "ITMC-1300",
+        "category": "Centro de usinagem CNC",
+        "filter": "itmc",
+        "image": "catalog/7b895bc4d84302ac.png",
+        "gallery": [
+          "catalog/7b895bc4d84302ac.png",
+          "catalog/4866560f236fb8f0.png",
+          "catalog/1be3ee26b9a14277.png"
+        ],
+        "tag": "LINHA ITMC",
+        "headline": "Linha ITMC",
+        "description": "– Comando Siemens 828 D; – Trocador Arm Type 24 posições; – Spindle 10.000 RPM; – Eixo arvore BT40; – Transportador de cavaco tipo – parafuso.",
+        "descriptionFull": "– Comando Siemens 828 D; – Trocador Arm Type 24 posições; – Spindle 10.000 RPM; – Eixo arvore BT40; – Transportador de cavaco tipo – parafuso. – Controle remoto MPG. – Sistema completo de refrigeração; – Sistema completo de lubrificação; – Proteção telescópicas nos Eixos X,Y e Z. – Luminária de trabalho; – Luzes indicadoras de trabalho. Itens opcionais – 4º eixo Okada 160/200/250/300 mm; – Presseter de ferramentas Renishaw; – Apalpador Renishaw; – Comando numérico Fanuc; – Comando numérico Mitsubishi M80A e M80B ; – Spindle direct driver 12000RPM – Refrigeração pelo centro da ferramenta(20bar) – Cooler de refrigeração do eixo árvore. – Transportador tipo esteira",
+        "features": [
+          "Comando Siemens 828 D",
+          "Trocador Arm Type 24 posições",
+          "Spindle 10.000 RPM",
+          "Eixo arvore BT40",
+          "Transportador de cavaco tipo",
+          "parafuso.",
+          "Controle remoto MPG.",
+          "Sistema completo de refrigeração",
+          "Sistema completo de lubrificação",
+          "Proteção telescópicas nos",
+          "Eixos X,Y e Z.",
+          "Luminária de trabalho",
+          "Luzes indicadoras de trabalho.",
+          "4º eixo Okada 160/200/250/300 mm",
+          "Presseter de ferramentas Renishaw",
+          "Apalpador Renishaw",
+          "Comando numérico Fanuc",
+          "Comando numérico Mitsubishi M80A",
+          "Spindle direct driver 12000RPM",
+          "Refrigeração pelo centro da",
+          "ferramenta(20bar)",
+          "Cooler de refrigeração do",
+          "eixo árvore.",
+          "Transportador tipo esteira"
+        ],
+        "specs": [
+          [
+            "Mesa",
+            "1400 x 700 mm"
+          ],
+          [
+            "Curso do eixo X",
+            "1300 mm"
+          ],
+          [
+            "Curso do eixo Y",
+            "700 mm"
+          ],
+          [
+            "Curso do eixo Z",
+            "700 mm"
+          ],
+          [
+            "Rotação do eixo árvore",
+            "10000 (OPC Direct 12000) rpm"
+          ],
+          [
+            "Cone do eixo árvore",
+            "BT40 mm"
+          ],
+          [
+            "Distância do nariz do eixo a superfície da mesa",
+            "120-820 mm"
+          ],
+          [
+            "Distância do centro do eixo árvore a coluna",
+            "785 mm"
+          ],
+          [
+            "Carga máxima sobre a mesa",
+            "1000 kg"
+          ],
+          [
+            "Velocidade de avanço rápido dos eixos XY",
+            "24 m/min"
+          ],
+          [
+            "Velocidade de avanço rápido do eixo Z",
+            "20 m/min"
+          ],
+          [
+            "Velocidade de avanço de corte",
+            "0-10.000 m/min"
+          ],
+          [
+            "Motor Spindle",
+            "20 hp"
+          ],
+          [
+            "Posições do trocador de ferramentas",
+            "24 pos"
+          ],
+          [
+            "Movimentos nos 3 eixos",
+            "Guias lineares"
+          ],
+          [
+            "Precisão de posicionamento nos eixos XYZ",
+            "0,0008 mm"
+          ],
+          [
+            "Precisão de repetibilidade nos eixos XYZ",
+            "0,0005 mm"
+          ],
+          [
+            "Peso da máquina",
+            "8200 kg"
+          ],
+          [
+            "Dimensões da máquina",
+            "3820 x 2560 x 3100 mm"
+          ]
+        ],
+        "stats": [
+          [
+            "1300 mm",
+            "Curso do eixo X"
+          ],
+          [
+            "10000 (OPC Direct 12000) rpm",
+            "Rotação do eixo árvore"
+          ],
+          [
+            "1400 x 700 mm",
+            "Mesa"
+          ]
+        ],
+        "source": "https://intercncmaquinas.com.br/?post_type=product&p=220"
+      },
+      {
+        "id": "itmc-1500",
+        "wooId": 221,
+        "name": "Centro de Usinagem ITMC-1500",
+        "model": "ITMC-1500",
+        "category": "Centro de usinagem CNC",
+        "filter": "itmc",
+        "image": "catalog/447ef3f66486e28b.png",
+        "gallery": [
+          "catalog/447ef3f66486e28b.png",
+          "catalog/4866560f236fb8f0.png",
+          "catalog/1be3ee26b9a14277.png"
+        ],
+        "tag": "LINHA ITMC",
+        "headline": "Linha ITMC",
+        "description": "– Comando Siemens 828 D; – Trocador Arm Type 24 posições – Spindle 10.000 RPM; – Eixo arvore BT40; – Transportador de cavaco tipo – parafuso.",
+        "descriptionFull": "– Comando Siemens 828 D; – Trocador Arm Type 24 posições – Spindle 10.000 RPM; – Eixo arvore BT40; – Transportador de cavaco tipo – parafuso. – Controle remoto MPG. – Sistema completo de refrigeração; – Sistema completo de lubrificação; – Proteção telescópicas nos Eixos X,Y e Z. – Luminária de trabalho; – Luzes indicadoras de trabalho. Itens opcionais – 4º eixo Okada 160/200/250/300 mm; – Presseter de ferramentas Renishaw; – Apalpador Renishaw; – Comando numérico Fanuc; – Comando numérico Mitsubishi M80A e M80B ; – Spindle direct driver 12000RPM – Refrigeração pelo centro da ferramenta(20bar) – Cooler de refrigeração do eixo árvore. – Transportador tipo esteira",
+        "features": [
+          "Comando Siemens 828 D",
+          "Trocador Arm Type 24 posições",
+          "Spindle 10.000 RPM",
+          "Eixo arvore BT40",
+          "Transportador de cavaco tipo",
+          "parafuso.",
+          "Controle remoto MPG.",
+          "Sistema completo de refrigeração",
+          "Sistema completo de lubrificação",
+          "Proteção telescópicas nos",
+          "Eixos X,Y e Z.",
+          "Luminária de trabalho",
+          "Luzes indicadoras de trabalho.",
+          "4º eixo Okada 160/200/250/300 mm",
+          "Presseter de ferramentas Renishaw",
+          "Apalpador Renishaw",
+          "Comando numérico Fanuc",
+          "Comando numérico Mitsubishi M80A",
+          "Spindle direct driver 12000RPM",
+          "Refrigeração pelo centro da",
+          "ferramenta(20bar)",
+          "Cooler de refrigeração do",
+          "eixo árvore.",
+          "Transportador tipo esteira"
+        ],
+        "specs": [
+          [
+            "Mesa",
+            "1600 x 800 mm"
+          ],
+          [
+            "Curso do eixo X",
+            "1500 mm"
+          ],
+          [
+            "Curso do eixo Y",
+            "800 mm"
+          ],
+          [
+            "Curso do eixo Z",
+            "700 mm"
+          ],
+          [
+            "Rotação do eixo árvore",
+            "10000 (OPC Direct 12000) rpm"
+          ],
+          [
+            "Cone do eixo árvore",
+            "BT40 mm"
+          ],
+          [
+            "Distância do nariz do eixo a superfície da mesa",
+            "150-850 mm"
+          ],
+          [
+            "Distância do centro do eixo árvore a coluna",
+            "700 mm"
+          ],
+          [
+            "Carga máxima sobre a mesa",
+            "1400 kg"
+          ],
+          [
+            "Velocidade de avanço rápido dos eixos XY",
+            "24 m/min"
+          ],
+          [
+            "Velocidade de avanço rápido do eixo Z",
+            "20 m/min"
+          ],
+          [
+            "Velocidade de avanço de corte",
+            "0-10.000 m/min"
+          ],
+          [
+            "Motor Spindle",
+            "25 hp"
+          ],
+          [
+            "Posições do trocador de ferramentas",
+            "24 pos"
+          ],
+          [
+            "Movimentos nos 3 eixos",
+            "Guias lineares"
+          ],
+          [
+            "Precisão de posicionamento nos eixos XYZ",
+            "0,0008 mm"
+          ],
+          [
+            "Precisão de repetibilidade nos eixos XYZ",
+            "0,0005 mm"
+          ],
+          [
+            "Peso da máquina",
+            "1200 kg"
+          ],
+          [
+            "Dimensões da máquina",
+            "4100 x 2820 x 3610 mm"
+          ]
+        ],
+        "stats": [
+          [
+            "1500 mm",
+            "Curso do eixo X"
+          ],
+          [
+            "10000 (OPC Direct 12000) rpm",
+            "Rotação do eixo árvore"
+          ],
+          [
+            "1600 x 800 mm",
+            "Mesa"
+          ]
+        ],
+        "source": "https://intercncmaquinas.com.br/?post_type=product&p=221"
+      },
+      {
+        "id": "itb-150",
+        "wooId": 222,
+        "name": "Torno de Barramento Paralelo ITB-150",
+        "model": "ITB-150",
+        "category": "Torno de barramento paralelo",
+        "filter": "itb",
+        "image": "catalog/26c1b83ca808a2be.png",
+        "gallery": [
+          "catalog/26c1b83ca808a2be.png"
+        ],
+        "tag": "LINHA ITB",
+        "headline": "Linha ITB",
+        "description": "ITENS STANDARD Comando Siemens 808 D; Placa hidráulica 6; Torre Porta Ferramenta 6 Eixos X e Z controlados por servo motor; Movimentação através de guias lineares; Sistema completo de refrigeração; Sistema completo de lubrificação; Entradas USB e RS232…",
+        "descriptionFull": "ITENS STANDARD Comando Siemens 808 D; Placa hidráulica 6; Torre Porta Ferramenta 6 Eixos X e Z controlados por servo motor; Movimentação através de guias lineares; Sistema completo de refrigeração; Sistema completo de lubrificação; Entradas USB e RS232; Niveladores; Luminárias de trabalho; Carenagem completa. Obs.: Contraponto não disponível para o modelo ITB-150. Consulte outros modelos Itens opcionais Transportador de cavaco Comando numérico Fanuc",
+        "features": [
+          "ITENS STANDARD Comando Siemens 808 D",
+          "Placa hidráulica 6",
+          "Torre Porta Ferramenta 6",
+          "Eixos X e Z controlados por servo motor",
+          "Movimentação através de guias lineares",
+          "Sistema completo de refrigeração",
+          "Sistema completo de lubrificação",
+          "Entradas USB e RS232",
+          "Niveladores",
+          "Luminárias de trabalho",
+          "Carenagem completa.",
+          "Obs.: Contraponto não disponível para o modelo ITB-150. Consulte outros modelos",
+          "Itens opcionais Transportador de cavaco Comando numérico Fanuc"
+        ],
+        "specs": [
+          [
+            "Movimento dos eixos",
+            "Guia Lineares"
+          ],
+          [
+            "Diâmetro da placa hidráulica",
+            "160 mm"
+          ],
+          [
+            "Diâmetro admissível sobre o barramento",
+            "350 mm"
+          ],
+          [
+            "Diâmetro máximo torneável sobre o carro",
+            "150 mm"
+          ],
+          [
+            "Comprimento máximo torneável",
+            "350 mm"
+          ],
+          [
+            "Comprimento máximo torneável",
+            "-"
+          ],
+          [
+            "Torre Porta Ferramenta",
+            "6 posições posições"
+          ],
+          [
+            "Diâmetro de passagem do eixo árvore",
+            "42 mm"
+          ],
+          [
+            "Nariz do eixo árvore",
+            "A2-5"
+          ],
+          [
+            "Gama de Velocidade do eixo",
+            "0-3000 rpm"
+          ],
+          [
+            "Curso do eixo X",
+            "300 mm"
+          ],
+          [
+            "Curso do eixo Z",
+            "-"
+          ],
+          [
+            "Avanço rápido X/Z",
+            "15-20 m/min"
+          ],
+          [
+            "Suporte de ferramenta externo",
+            "20x20 mm"
+          ],
+          [
+            "Suporte de ferramenta interno",
+            "16 mm"
+          ],
+          [
+            "Sede interna do contraponto",
+            "Sem contraponto mm"
+          ],
+          [
+            "Largura do barramento",
+            "300 mm"
+          ],
+          [
+            "Posicionamento de contraponto",
+            "Sem contraponto"
+          ],
+          [
+            "Acionamento do contraponto",
+            "Sem contraponto"
+          ],
+          [
+            "Curso do Mangote",
+            "- mm"
+          ],
+          [
+            "Sede interna do mangote",
+            "-"
+          ],
+          [
+            "Motor do spindle",
+            "5,5 hp"
+          ],
+          [
+            "Potência da bomba de refrigeração",
+            "- hp"
+          ],
+          [
+            "Potência requerida",
+            "- kva"
+          ],
+          [
+            "Dimensões da máquina",
+            "1680 x 1300 x 1720 mm"
+          ],
+          [
+            "Peso da máquina",
+            "1200 kg"
+          ]
+        ],
+        "stats": [
+          [
+            "300 mm",
+            "Curso do eixo X"
+          ],
+          [
+            "350 mm",
+            "Diâmetro admissível sobre o barramento"
+          ],
+          [
+            "Guia Lineares",
+            "Movimento dos eixos"
+          ]
+        ],
+        "source": "https://intercncmaquinas.com.br/?post_type=product&p=222"
+      },
+      {
+        "id": "itbt-400",
+        "wooId": 749,
+        "name": "Torno de Barramento Inclinado ITBT-400",
+        "model": "ITBT-400",
+        "category": "Torno CNC de barramento inclinado",
+        "filter": "itbt",
+        "image": "catalog/ef2feac99a5b8b7e.png",
+        "gallery": [
+          "catalog/ef2feac99a5b8b7e.png"
+        ],
+        "tag": "LINHA ITBT",
+        "headline": "Linha ITBT",
+        "description": "ITENS STANDARD: Comando Siemens 808 D; Contra ponto hidráulico; Torre de 8 ou 12 posições; Transportador de cavaco; Placa hidráulica 3 castanhas; Sistema completo de refrigeração; Luzes indicadores de trabalho; Sistema hidráulico completo; Sistema de…",
+        "descriptionFull": "ITENS STANDARD: Comando Siemens 808 D; Contra ponto hidráulico; Torre de 8 ou 12 posições; Transportador de cavaco; Placa hidráulica 3 castanhas; Sistema completo de refrigeração; Luzes indicadores de trabalho; Sistema hidráulico completo; Sistema de lubrificação Carenagem completa; ITENS OPCIONAIS: Presseter de Ferramentas; Comando Numérico Fanuc;",
+        "features": [
+          "ITENS STANDARD: Comando Siemens 808 D",
+          "Contra ponto hidráulico",
+          "Torre de 8 ou 12 posições",
+          "Transportador de cavaco",
+          "Placa hidráulica 3 castanhas",
+          "Sistema completo de refrigeração",
+          "Luzes indicadores de trabalho",
+          "Sistema hidráulico completo",
+          "Sistema de lubrificação",
+          "Carenagem completa",
+          "ITENS OPCIONAIS: Presseter de Ferramentas",
+          "Comando Numérico Fanuc"
+        ],
+        "specs": [
+          [
+            "Movimento dos eixos",
+            "Guias lineares"
+          ],
+          [
+            "Diâmetro da placa hidráulica",
+            "200 (opc250) mm"
+          ],
+          [
+            "Diâmetro admissível sobre o barramento",
+            "400 mm"
+          ],
+          [
+            "Diâmetro máximo torneável sobre o carro",
+            "320 mm"
+          ],
+          [
+            "Comprimento máximo entre pontas",
+            "600/1000 mm"
+          ],
+          [
+            "Torre Porta Ferramenta",
+            "8T(opc12T) pos"
+          ],
+          [
+            "passagem do eixo árvore",
+            "85(opc75) mm"
+          ],
+          [
+            "Capacidade de barras",
+            " mm"
+          ],
+          [
+            "Nariz do eixo árvore",
+            "A2-8 (opcA2-6)"
+          ],
+          [
+            "Gama de velocidades do eixo árvore",
+            "2000 rpm"
+          ],
+          [
+            "Curso do eixo X",
+            "250 mm"
+          ],
+          [
+            "Curso do eixo Z",
+            "600/100 mm"
+          ],
+          [
+            "Avanço rápido X/Z",
+            "20/16 m/min"
+          ],
+          [
+            "Suporte de ferramenta externo",
+            "25x25 (opc 40) mm"
+          ],
+          [
+            "Acionamento do contraponto",
+            "hidráulico"
+          ],
+          [
+            "Potência instalada",
+            "35 kva"
+          ],
+          [
+            "Potência do motor do eixo",
+            "15(opc 20) hp"
+          ],
+          [
+            "Dimensões da máquina",
+            "2900x3100x1800 mm"
+          ],
+          [
+            "Peso da máquina",
+            "3100/3600 kg"
+          ]
+        ],
+        "stats": [
+          [
+            "250 mm",
+            "Curso do eixo X"
+          ],
+          [
+            "400 mm",
+            "Diâmetro admissível sobre o barramento"
+          ],
+          [
+            "Guias lineares",
+            "Movimento dos eixos"
+          ]
+        ],
+        "source": "https://intercncmaquinas.com.br/?post_type=product&p=749"
+      },
+      {
+        "id": "itb-200-500",
+        "wooId": 751,
+        "name": "Torno de Barramento Paralelo ITB-200/500",
+        "model": "ITB-200/500",
+        "category": "Torno de barramento paralelo",
+        "filter": "itb",
+        "image": "catalog/f45616bd31398f4a.webp",
+        "gallery": [
+          "catalog/f45616bd31398f4a.webp",
+          "catalog/9c857810f57172a2.jpg",
+          "catalog/4eea42f565888daa.jpg",
+          "catalog/db04ec23a491e468.jpg",
+          "catalog/a2dfe3be5bbefdae.jpg",
+          "catalog/7e16c907559939a4.jpg",
+          "catalog/82f4838517356731.jpg"
+        ],
+        "tag": "LINHA ITB",
+        "headline": "Linha ITB",
+        "description": "CARACTERÍSTICAS STANDARDS -Contra ponto hidráulico -Comando Siemens 808D -Placa hidráulica de 200 mm -Torre Porta Ferramenta 8 posições Itens opcionais Transportador de cavaco Comando numérico Fanuc",
+        "descriptionFull": "CARACTERÍSTICAS STANDARDS -Contra ponto hidráulico -Comando Siemens 808D -Placa hidráulica de 200 mm -Torre Porta Ferramenta 8 posições Itens opcionais Transportador de cavaco Comando numérico Fanuc",
+        "features": [
+          "Contra ponto hidráulico -Comando Siemens 808D -Placa hidráulica de 200 mm -Torre Porta Ferramenta 8 posições",
+          "Itens opcionais Transportador de cavaco Comando numérico Fanuc"
+        ],
+        "specs": [
+          [
+            "Movimento dos eixos",
+            "Barramento"
+          ],
+          [
+            "Diâmetro da placa hidráulica",
+            "200 mm"
+          ],
+          [
+            "Diâmetro admissível sobre o barramento",
+            "400 mm"
+          ],
+          [
+            "Diâmetro máximo torneável sobre o carro",
+            "220 mm"
+          ],
+          [
+            "Comprimento máximo torneável",
+            "500 mm"
+          ],
+          [
+            "Comprimento máximo torneável",
+            "-"
+          ],
+          [
+            "Torre Porta Ferramenta",
+            "8 posições posições"
+          ],
+          [
+            "Diâmetro de passagem do eixo árvore",
+            "50 mm"
+          ],
+          [
+            "Nariz do eixo árvore",
+            "A2-6"
+          ],
+          [
+            "Gama de Velocidade do eixo",
+            "0-2500 rpm"
+          ],
+          [
+            "Curso do eixo X",
+            "330 mm"
+          ],
+          [
+            "Curso do eixo Z",
+            "-"
+          ],
+          [
+            "Avanço rápido X/Z",
+            "10 m/min"
+          ],
+          [
+            "Suporte de ferramenta externo",
+            "25x25 mm"
+          ],
+          [
+            "Suporte de ferramenta interno",
+            "20 mm"
+          ],
+          [
+            "Sede interna do contraponto",
+            "5 mm"
+          ],
+          [
+            "Largura do barramento",
+            "330 mm"
+          ],
+          [
+            "Posicionamento de contraponto",
+            "Manual"
+          ],
+          [
+            "Acionamento do contraponto",
+            "Hidráulico"
+          ],
+          [
+            "Curso do Mangote",
+            "- mm"
+          ],
+          [
+            "Sede interna do mangote",
+            "-"
+          ],
+          [
+            "Motor do spindle",
+            "10 hp"
+          ],
+          [
+            "Potência da bomba de refrigeração",
+            "- hp"
+          ],
+          [
+            "Potência requerida",
+            "- kva"
+          ],
+          [
+            "Dimensões da máquina",
+            "1900 x 1620 x 1350 mm"
+          ],
+          [
+            "Peso da máquina",
+            "1700 kg"
+          ]
+        ],
+        "stats": [
+          [
+            "330 mm",
+            "Curso do eixo X"
+          ],
+          [
+            "400 mm",
+            "Diâmetro admissível sobre o barramento"
+          ],
+          [
+            "Barramento",
+            "Movimento dos eixos"
+          ]
+        ],
+        "source": "https://intercncmaquinas.com.br/?post_type=product&p=751"
+      },
+      {
+        "id": "itb-280-1000",
+        "wooId": 765,
+        "name": "Torno de Barramento Paralelo ITB-280/1000",
+        "model": "ITB-280/1000",
+        "category": "Torno de barramento paralelo",
+        "filter": "itb",
+        "image": "catalog/8a27ebf7227b4ab4.png",
+        "gallery": [
+          "catalog/8a27ebf7227b4ab4.png",
+          "catalog/2edf349923c16a45.jpg",
+          "catalog/841ac57f0a5a4f5e.jpg",
+          "catalog/0e24968d0ef94fc3.jpg",
+          "catalog/a5511c0e5e98a242.jpg",
+          "catalog/f36969966f11e423.jpg",
+          "catalog/d2d192b9fa3df4eb.jpg"
+        ],
+        "tag": "LINHA ITB",
+        "headline": "Linha ITB",
+        "description": "CARACTERÍSTICAS STANDARDS -Contra ponto hidráulico -Comando Siemens 808D -Placa hidráulica de 250 mm -Torre Porta Ferramenta 8 posições Itens opcionais Transportador de cavaco Comando numérico Fanuc",
+        "descriptionFull": "CARACTERÍSTICAS STANDARDS -Contra ponto hidráulico -Comando Siemens 808D -Placa hidráulica de 250 mm -Torre Porta Ferramenta 8 posições Itens opcionais Transportador de cavaco Comando numérico Fanuc",
+        "features": [
+          "Contra ponto hidráulico -Comando Siemens 808D -Placa hidráulica de 250 mm -Torre Porta Ferramenta 8 posições",
+          "Itens opcionais Transportador de cavaco Comando numérico Fanuc"
+        ],
+        "specs": [
+          [
+            "Movimento dos eixos",
+            "Barramento"
+          ],
+          [
+            "Diâmetro da placa hidráulica",
+            "250 mm"
+          ],
+          [
+            "Diâmetro admissível sobre o barramento",
+            "500 mm"
+          ],
+          [
+            "Diâmetro máximo torneável sobre o carro",
+            "280 mm"
+          ],
+          [
+            "Comprimento máximo torneável",
+            "1000/1500/2000 mm"
+          ],
+          [
+            "Comprimento máximo torneável",
+            "900"
+          ],
+          [
+            "Torre Porta Ferramenta",
+            "8 posições posições"
+          ],
+          [
+            "Diâmetro de passagem do eixo árvore",
+            "70 mm"
+          ],
+          [
+            "Nariz do eixo árvore",
+            "A2-8"
+          ],
+          [
+            "Gama de Velocidade do eixo",
+            "0-2500 rpm"
+          ],
+          [
+            "Curso do eixo X",
+            "350 mm"
+          ],
+          [
+            "Curso do eixo Z",
+            "-"
+          ],
+          [
+            "Avanço rápido X/Z",
+            "8 m/min"
+          ],
+          [
+            "Suporte de ferramenta externo",
+            "25x25 mm"
+          ],
+          [
+            "Suporte de ferramenta interno",
+            "32 mm"
+          ],
+          [
+            "Sede interna do contraponto",
+            "5 mm"
+          ],
+          [
+            "Largura do barramento",
+            "400 mm"
+          ],
+          [
+            "Posicionamento de contraponto",
+            "Manual"
+          ],
+          [
+            "Acionamento do contraponto",
+            "Hidráulico"
+          ],
+          [
+            "Curso do Mangote",
+            "100 mm"
+          ],
+          [
+            "Sede interna do mangote",
+            "CM4"
+          ],
+          [
+            "Motor do spindle",
+            "01/ago hp"
+          ],
+          [
+            "Potência da bomba de refrigeração",
+            "10 hp"
+          ],
+          [
+            "Potência requerida",
+            "- kva"
+          ],
+          [
+            "Dimensões da máquina",
+            "2860 / 3110/ 3620/ 1600 × 1750 mm"
+          ],
+          [
+            "Peso da máquina",
+            "2950/3300/3550 kg"
+          ]
+        ],
+        "stats": [
+          [
+            "350 mm",
+            "Curso do eixo X"
+          ],
+          [
+            "500 mm",
+            "Diâmetro admissível sobre o barramento"
+          ],
+          [
+            "Barramento",
+            "Movimento dos eixos"
+          ]
+        ],
+        "source": "https://intercncmaquinas.com.br/?post_type=product&p=765"
+      },
+      {
+        "id": "itb-420",
+        "wooId": 778,
+        "name": "Torno de Barramento Paralelo ITB-420",
+        "model": "ITB-420",
+        "category": "Torno de barramento paralelo",
+        "filter": "itb",
+        "image": "catalog/8a27ebf7227b4ab4.png",
+        "gallery": [
+          "catalog/8a27ebf7227b4ab4.png"
+        ],
+        "tag": "LINHA ITB",
+        "headline": "Linha ITB",
+        "description": "CARACTERÍSTICAS STANDARDS Contra ponto hidráulico Comando Siemens 808D Placa hidráulica de 250 mm Torre Porta Ferramenta 8 posições Itens opcionais Transportador de cavaco Comando numérico Fanuc",
+        "descriptionFull": "CARACTERÍSTICAS STANDARDS Contra ponto hidráulico Comando Siemens 808D Placa hidráulica de 250 mm Torre Porta Ferramenta 8 posições Itens opcionais Transportador de cavaco Comando numérico Fanuc",
+        "features": [
+          "Contra ponto hidráulico Comando Siemens 808D Placa hidráulica de 250 mm Torre Porta Ferramenta 8 posições",
+          "Itens opcionais Transportador de cavaco Comando numérico Fanuc"
+        ],
+        "specs": [
+          [
+            "Movimento dos eixos",
+            "Barramento"
+          ],
+          [
+            "Diâmetro da placa hidráulica",
+            "300 mm"
+          ],
+          [
+            "Diâmetro admissível sobre o barramento",
+            "600 mm"
+          ],
+          [
+            "Diâmetro máximo torneável sobre o carro",
+            "420 mm"
+          ],
+          [
+            "Comprimento máximo torneável",
+            "1000/1500/2000/3000 mm"
+          ],
+          [
+            "Comprimento máximo torneável",
+            "-"
+          ],
+          [
+            "Torre Porta Ferramenta",
+            "8 posições posições"
+          ],
+          [
+            "Diâmetro de passagem do eixo árvore",
+            "70 mm"
+          ],
+          [
+            "Nariz do eixo árvore",
+            "A2-8"
+          ],
+          [
+            "Gama de Velocidade do eixo",
+            "0-2500 rpm"
+          ],
+          [
+            "Curso do eixo X",
+            "380 mm"
+          ],
+          [
+            "Curso do eixo Z",
+            "-"
+          ],
+          [
+            "Avanço rápido X/Z",
+            "8 m/min"
+          ],
+          [
+            "Suporte de ferramenta externo",
+            "25x25 mm"
+          ],
+          [
+            "Suporte de ferramenta interno",
+            "32 mm"
+          ],
+          [
+            "Sede interna do contraponto",
+            "5 mm"
+          ],
+          [
+            "Largura do barramento",
+            "400 mm"
+          ],
+          [
+            "Posicionamento de contraponto",
+            "Manual"
+          ],
+          [
+            "Acionamento do contraponto",
+            "Hidráulico"
+          ],
+          [
+            "Curso do Mangote",
+            "- mm"
+          ],
+          [
+            "Sede interna do mangote",
+            "-"
+          ],
+          [
+            "Motor do spindle",
+            "20 hp"
+          ],
+          [
+            "Potência da bomba de refrigeração",
+            "- hp"
+          ],
+          [
+            "Potência requerida",
+            "- kva"
+          ],
+          [
+            "Dimensões da máquina",
+            "2600 / 3050/ 3350/ 3850 × 1800 × 22150 mm"
+          ],
+          [
+            "Peso da máquina",
+            "2950/3300/3550/3750 kg"
+          ]
+        ],
+        "stats": [
+          [
+            "380 mm",
+            "Curso do eixo X"
+          ],
+          [
+            "600 mm",
+            "Diâmetro admissível sobre o barramento"
+          ],
+          [
+            "Barramento",
+            "Movimento dos eixos"
+          ]
+        ],
+        "source": "https://intercncmaquinas.com.br/?post_type=product&p=778"
+      },
+      {
+        "id": "itbt-500",
+        "wooId": 919,
+        "name": "Torno de Barramento Inclinado com Torre - ITBT-500",
+        "model": "ITBT-500",
+        "category": "Torno CNC de barramento inclinado",
+        "filter": "itbt",
+        "image": "catalog/7dcb486631a2b65b.jpg",
+        "gallery": [
+          "catalog/7dcb486631a2b65b.jpg",
+          "catalog/fa7aa40c9d8ccc6d.png",
+          "catalog/fdc37b5827a65cae.png",
+          "catalog/166028b034171fca.png"
+        ],
+        "tag": "LINHA ITBT",
+        "headline": "Linha ITBT",
+        "description": "O Torno de Barramento Inclinado com Torre foi projetado para máxima eficiência e precisão, ideal para operações de usinagem que demandam alta produtividade.",
+        "descriptionFull": "O Torno de Barramento Inclinado com Torre foi projetado para máxima eficiência e precisão, ideal para operações de usinagem que demandam alta produtividade. Equipado com o avançado Comando Siemens 808 D e uma torre servo acionada de 12 posições, esta máquina oferece uma excelente combinação de velocidade e flexibilidade, permitindo trocas rápidas de ferramentas e operações contínuas com mínimo tempo de parada. Principais Características: • Comando Siemens 808 D: Sistema de controle CNC moderno e intuitivo, que permite programação e operação precisas, facilitando o controle de processos complexos. • Torre servo acionada de 12 posições: Troca automática e rápida de ferramentas com 12 posições, otimizando a produtividade e reduzindo o tempo de setup. • Contra ponto hidráulico: Proporciona suporte firme para peças longas e pesadas, garantindo precisão durante as operações de usinagem. • Transportador de cavaco: Sistema automático que remove os cavacos gerados durante a operação, garantindo um ambiente de trabalho limpo e seguro. • Placa hidráulica de 3 castanhas: Fixação segura e rápida de peças, oferecendo versatilidade para usinagem de componentes de diversos tamanhos e formatos. • Sistema completo de refrigeração: Mantém a temperatura controlada das ferramentas e peças durante a usinagem, melhorando a durabilidade e o acabamento. • Sistema hidráulico completo: Garante alta potência e precisão para manuseio de peças complexas, aumentando a segurança e a estabilidade operacional. • Luzes indicadoras de trabalho: Melhoram a visibilidade e monitoramento da máquina, permitindo uma operação mais segura e eficiente. • Sistema de lubrificação: Garante a lubrificação constante dos componentes móveis, reduzindo o desgaste e prolongando a vida útil da máquina. • Carenagem completa: Protege o operador e a máquina, garantindo segurança durante todo o processo de usinagem. Acessórios Inclusos: • Presseter de Ferramentas: Equipamento opcional para ajustes rápidos e precisos das ferramentas, reduzindo o tempo de setup e aumentando a eficiência na produção. • Comando numérico Fanuc: Alternativa ao Siemens 808 D, o Fanuc oferece uma solução CNC robusta, reconhecida pela sua confiabilidade e flexibilidade em ambientes industriais. Benefícios: O Torno de Barramento Inclinado com Torre foi projetado para indústrias que necessitam de alta produtividade e precisão constante em seus processos de usinagem. Com sua torre servo acionada de 12 posições, ele permite a troca automática de ferramentas, reduzindo o tempo ocioso e acelerando o ritmo de produção. Ideal para usinar peças complexas com eficiência, essa máquina proporciona alta flexibilidade em operações diversificadas. Com opções de controle como o Siemens 808 D ou Fanuc, e recursos opcionais como o Presseter de Ferramentas, este torno é uma solução poderosa para empresas que desejam otimizar seus processos, reduzir o tempo de setup e melhorar a qualidade das peças usinadas.",
+        "features": [
+          "O Torno de Barramento Inclinado com Torre foi projetado para máxima eficiência e precisão, ideal para operações de usinagem que demandam alta produtividade. Equipado com o avançado Comando Siemens 808 D e uma torre servo acionada de 12 posições, esta máquina oferece uma excelente combinação de velocidade e flexibilidade, permitindo trocas rápidas de ferramentas e operações contínuas com mínimo tempo de parada.",
+          "Principais Características:",
+          "• Comando Siemens 808 D: Sistema de controle CNC moderno e intuitivo, que permite programação e operação precisas, facilitando o controle de processos complexos.",
+          "• Torre servo acionada de 12 posições: Troca automática e rápida de ferramentas com 12 posições, otimizando a produtividade e reduzindo o tempo de setup.",
+          "• Contra ponto hidráulico: Proporciona suporte firme para peças longas e pesadas, garantindo precisão durante as operações de usinagem.",
+          "• Transportador de cavaco: Sistema automático que remove os cavacos gerados durante a operação, garantindo um ambiente de trabalho limpo e seguro.",
+          "• Placa hidráulica de 3 castanhas: Fixação segura e rápida de peças, oferecendo versatilidade para usinagem de componentes de diversos tamanhos e formatos.",
+          "• Sistema completo de refrigeração: Mantém a temperatura controlada das ferramentas e peças durante a usinagem, melhorando a durabilidade e o acabamento.",
+          "• Sistema hidráulico completo: Garante alta potência e precisão para manuseio de peças complexas, aumentando a segurança e a estabilidade operacional.",
+          "• Luzes indicadoras de trabalho: Melhoram a visibilidade e monitoramento da máquina, permitindo uma operação mais segura e eficiente.",
+          "• Sistema de lubrificação: Garante a lubrificação constante dos componentes móveis, reduzindo o desgaste e prolongando a vida útil da máquina.",
+          "• Carenagem completa: Protege o operador e a máquina, garantindo segurança durante todo o processo de usinagem.",
+          "Acessórios Inclusos:",
+          "• Presseter de Ferramentas: Equipamento opcional para ajustes rápidos e precisos das ferramentas, reduzindo o tempo de setup e aumentando a eficiência na produção.",
+          "• Comando numérico Fanuc: Alternativa ao Siemens 808 D, o Fanuc oferece uma solução CNC robusta, reconhecida pela sua confiabilidade e flexibilidade em ambientes industriais.",
+          "Benefícios:",
+          "O Torno de Barramento Inclinado com Torre foi projetado para indústrias que necessitam de alta produtividade e precisão constante em seus processos de usinagem. Com sua torre servo acionada de 12 posições, ele permite a troca automática de ferramentas, reduzindo o tempo ocioso e acelerando o ritmo de produção. Ideal para usinar peças complexas com eficiência, essa máquina proporciona alta flexibilidade em operações diversificadas.",
+          "Com opções de controle como o Siemens 808 D ou Fanuc, e recursos opcionais como o Presseter de Ferramentas, este torno é uma solução poderosa para empresas que desejam otimizar seus processos, reduzir o tempo de setup e melhorar a qualidade das peças usinadas."
+        ],
+        "specs": [
+          [
+            "Movimento dos eixos",
+            "Guias lineares"
+          ],
+          [
+            "Diâmetro da placa hidráulica",
+            "200 mm"
+          ],
+          [
+            "Diâmetro admissível sobre o barramento",
+            "500 mm"
+          ],
+          [
+            "Diâmetro máximo torneável sobre o carro",
+            "310 mm"
+          ],
+          [
+            "Comprimento máximo entre pontas",
+            "500 mm"
+          ],
+          [
+            "Torre servo acionada",
+            "12T pos"
+          ],
+          [
+            "Passagem do eixo árvore",
+            "65 mm"
+          ],
+          [
+            "Capacidade de barras",
+            "50 mm"
+          ],
+          [
+            "Nariz do eixo árvore",
+            "A2-6"
+          ],
+          [
+            "Gama de velocidades do eixo árvore",
+            "3000 rpm"
+          ],
+          [
+            "Curso do eixo X",
+            "220 mm"
+          ],
+          [
+            "Curso do eixo Z",
+            "520 mm"
+          ],
+          [
+            "Avanço rápido X/Z",
+            "30/30 m/min"
+          ],
+          [
+            "Suporte de ferramenta externo",
+            "25x25 mm"
+          ],
+          [
+            "Acionamento do contraponto",
+            "Hidráulico"
+          ],
+          [
+            "Curso do Mangote",
+            "80 mm"
+          ],
+          [
+            "Sede interna do Mangote",
+            "MT5"
+          ],
+          [
+            "Potência do Motor do eixo",
+            "15 hp"
+          ],
+          [
+            "Dimensões da máquina",
+            "2800 x 1850 x 1870 mm"
+          ],
+          [
+            "Peso da máquina",
+            "3850 kg"
+          ]
+        ],
+        "stats": [
+          [
+            "220 mm",
+            "Curso do eixo X"
+          ],
+          [
+            "500 mm",
+            "Diâmetro admissível sobre o barramento"
+          ],
+          [
+            "Guias lineares",
+            "Movimento dos eixos"
+          ]
+        ],
+        "source": "https://intercncmaquinas.com.br/?post_type=product&p=919"
+      },
+      {
+        "id": "itbt-560",
+        "wooId": 920,
+        "name": "Torno de Barramento Inclinado com Torre - ITBT-560",
+        "model": "ITBT-560",
+        "category": "Torno CNC de barramento inclinado",
+        "filter": "itbt",
+        "image": "catalog/7c850b85c9a326e0.jpg",
+        "gallery": [
+          "catalog/7c850b85c9a326e0.jpg",
+          "catalog/166028b034171fca.png",
+          "catalog/fdc37b5827a65cae.png",
+          "catalog/fa7aa40c9d8ccc6d.png"
+        ],
+        "tag": "LINHA ITBT",
+        "headline": "Linha ITBT",
+        "description": "O Torno de Barramento Inclinado com Torre foi projetado para máxima eficiência e precisão, ideal para operações de usinagem que demandam alta produtividade.",
+        "descriptionFull": "O Torno de Barramento Inclinado com Torre foi projetado para máxima eficiência e precisão, ideal para operações de usinagem que demandam alta produtividade. Equipado com o avançado Comando Siemens 808 D e uma torre servo acionada de 12 posições, esta máquina oferece uma excelente combinação de velocidade e flexibilidade, permitindo trocas rápidas de ferramentas e operações contínuas com mínimo tempo de parada. Principais Características: • Comando Siemens 808 D: Sistema de controle CNC moderno e intuitivo, que permite programação e operação precisas, facilitando o controle de processos complexos. • Torre servo acionada de 12 posições: Troca automática e rápida de ferramentas com 12 posições, otimizando a produtividade e reduzindo o tempo de setup. • Contra ponto hidráulico: Proporciona suporte firme para peças longas e pesadas, garantindo precisão durante as operações de usinagem. • Transportador de cavaco: Sistema automático que remove os cavacos gerados durante a operação, garantindo um ambiente de trabalho limpo e seguro. • Placa hidráulica de 3 castanhas: Fixação segura e rápida de peças, oferecendo versatilidade para usinagem de componentes de diversos tamanhos e formatos. • Sistema completo de refrigeração: Mantém a temperatura controlada das ferramentas e peças durante a usinagem, melhorando a durabilidade e o acabamento. • Sistema hidráulico completo: Garante alta potência e precisão para manuseio de peças complexas, aumentando a segurança e a estabilidade operacional. • Luzes indicadoras de trabalho: Melhoram a visibilidade e monitoramento da máquina, permitindo uma operação mais segura e eficiente. • Sistema de lubrificação: Garante a lubrificação constante dos componentes móveis, reduzindo o desgaste e prolongando a vida útil da máquina. • Carenagem completa: Protege o operador e a máquina, garantindo segurança durante todo o processo de usinagem. Acessórios Inclusos: • Presseter de Ferramentas: Equipamento opcional para ajustes rápidos e precisos das ferramentas, reduzindo o tempo de setup e aumentando a eficiência na produção. • Comando numérico Fanuc: Alternativa ao Siemens 808 D, o Fanuc oferece uma solução CNC robusta, reconhecida pela sua confiabilidade e flexibilidade em ambientes industriais. Benefícios: O Torno de Barramento Inclinado com Torre foi projetado para indústrias que necessitam de alta produtividade e precisão constante em seus processos de usinagem. Com sua torre servo acionada de 12 posições, ele permite a troca automática de ferramentas, reduzindo o tempo ocioso e acelerando o ritmo de produção. Ideal para usinar peças complexas com eficiência, essa máquina proporciona alta flexibilidade em operações diversificadas. Com opções de controle como o Siemens 808 D ou Fanuc, e recursos opcionais como o Presseter de Ferramentas, este torno é uma solução poderosa para empresas que desejam otimizar seus processos, reduzir o tempo de setup e melhorar a qualidade das peças usinadas.",
+        "features": [
+          "O Torno de Barramento Inclinado com Torre foi projetado para máxima eficiência e precisão, ideal para operações de usinagem que demandam alta produtividade. Equipado com o avançado Comando Siemens 808 D e uma torre servo acionada de 12 posições, esta máquina oferece uma excelente combinação de velocidade e flexibilidade, permitindo trocas rápidas de ferramentas e operações contínuas com mínimo tempo de parada.",
+          "Principais Características:",
+          "• Comando Siemens 808 D: Sistema de controle CNC moderno e intuitivo, que permite programação e operação precisas, facilitando o controle de processos complexos.",
+          "• Torre servo acionada de 12 posições: Troca automática e rápida de ferramentas com 12 posições, otimizando a produtividade e reduzindo o tempo de setup.",
+          "• Contra ponto hidráulico: Proporciona suporte firme para peças longas e pesadas, garantindo precisão durante as operações de usinagem.",
+          "• Transportador de cavaco: Sistema automático que remove os cavacos gerados durante a operação, garantindo um ambiente de trabalho limpo e seguro.",
+          "• Placa hidráulica de 3 castanhas: Fixação segura e rápida de peças, oferecendo versatilidade para usinagem de componentes de diversos tamanhos e formatos.",
+          "• Sistema completo de refrigeração: Mantém a temperatura controlada das ferramentas e peças durante a usinagem, melhorando a durabilidade e o acabamento.",
+          "• Sistema hidráulico completo: Garante alta potência e precisão para manuseio de peças complexas, aumentando a segurança e a estabilidade operacional.",
+          "• Luzes indicadoras de trabalho: Melhoram a visibilidade e monitoramento da máquina, permitindo uma operação mais segura e eficiente.",
+          "• Sistema de lubrificação: Garante a lubrificação constante dos componentes móveis, reduzindo o desgaste e prolongando a vida útil da máquina.",
+          "• Carenagem completa: Protege o operador e a máquina, garantindo segurança durante todo o processo de usinagem.",
+          "Acessórios Inclusos:",
+          "• Presseter de Ferramentas: Equipamento opcional para ajustes rápidos e precisos das ferramentas, reduzindo o tempo de setup e aumentando a eficiência na produção.",
+          "• Comando numérico Fanuc: Alternativa ao Siemens 808 D, o Fanuc oferece uma solução CNC robusta, reconhecida pela sua confiabilidade e flexibilidade em ambientes industriais.",
+          "Benefícios:",
+          "O Torno de Barramento Inclinado com Torre foi projetado para indústrias que necessitam de alta produtividade e precisão constante em seus processos de usinagem. Com sua torre servo acionada de 12 posições, ele permite a troca automática de ferramentas, reduzindo o tempo ocioso e acelerando o ritmo de produção. Ideal para usinar peças complexas com eficiência, essa máquina proporciona alta flexibilidade em operações diversificadas.",
+          "Com opções de controle como o Siemens 808 D ou Fanuc, e recursos opcionais como o Presseter de Ferramentas, este torno é uma solução poderosa para empresas que desejam otimizar seus processos, reduzir o tempo de setup e melhorar a qualidade das peças usinadas."
+        ],
+        "specs": [
+          [
+            "Movimento dos eixos",
+            "Guias lineares"
+          ],
+          [
+            "Diâmetro da placa hidráulica",
+            "250 mm"
+          ],
+          [
+            "Diâmetro admissível sobre o barramento",
+            "560 mm"
+          ],
+          [
+            "Diâmetro máximo torneável sobre o carro",
+            "460 mm"
+          ],
+          [
+            "Comprimento máximo entre pontas",
+            "1000 mm"
+          ],
+          [
+            "Torre servo acionada",
+            "12T pos"
+          ],
+          [
+            "Passagem do eixo árvore",
+            "85 mm"
+          ],
+          [
+            "Capacidade de barras",
+            "70 mm"
+          ],
+          [
+            "Nariz do eixo árvore",
+            "A2-8"
+          ],
+          [
+            "Gama de velocidades do eixo árvore",
+            "3000 rpm"
+          ],
+          [
+            "Curso do eixo X",
+            "220 mm"
+          ],
+          [
+            "Curso do eixo Z",
+            "520 mm"
+          ],
+          [
+            "Avanço rápido X/Z",
+            "30/30 m/min"
+          ],
+          [
+            "Suporte de ferramenta externo",
+            "25x25 mm"
+          ],
+          [
+            "Acionamento do contraponto",
+            "Hidráulico"
+          ],
+          [
+            "Curso do Mangote",
+            "80 mm"
+          ],
+          [
+            "Sede interna do Mangote",
+            "MT5"
+          ],
+          [
+            "Potência do Motor do eixo",
+            "20 hp"
+          ],
+          [
+            "Dimensões da máquina",
+            "2850 x 2070x 2000 mm"
+          ],
+          [
+            "Peso da máquina",
+            "4000 kg"
+          ]
+        ],
+        "stats": [
+          [
+            "220 mm",
+            "Curso do eixo X"
+          ],
+          [
+            "560 mm",
+            "Diâmetro admissível sobre o barramento"
+          ],
+          [
+            "Guias lineares",
+            "Movimento dos eixos"
+          ]
+        ],
+        "source": "https://intercncmaquinas.com.br/?post_type=product&p=920"
+      },
+      {
+        "id": "itbt-660",
+        "wooId": 921,
+        "name": "Torno de Barramento Inclinado com Torre - ITBT-660",
+        "model": "ITBT-660",
+        "category": "Torno CNC de barramento inclinado",
+        "filter": "itbt",
+        "image": "catalog/df46fac7ce8f00ad.jpg",
+        "gallery": [
+          "catalog/df46fac7ce8f00ad.jpg",
+          "catalog/166028b034171fca.png",
+          "catalog/fdc37b5827a65cae.png",
+          "catalog/fa7aa40c9d8ccc6d.png"
+        ],
+        "tag": "LINHA ITBT",
+        "headline": "Linha ITBT",
+        "description": "O Torno de Barramento Inclinado com Torre foi projetado para máxima eficiência e precisão, ideal para operações de usinagem que demandam alta produtividade.",
+        "descriptionFull": "O Torno de Barramento Inclinado com Torre foi projetado para máxima eficiência e precisão, ideal para operações de usinagem que demandam alta produtividade. Equipado com o avançado Comando Siemens 808 D e uma torre servo acionada de 12 posições, esta máquina oferece uma excelente combinação de velocidade e flexibilidade, permitindo trocas rápidas de ferramentas e operações contínuas com mínimo tempo de parada. Principais Características: • Comando Siemens 808 D: Sistema de controle CNC moderno e intuitivo, que permite programação e operação precisas, facilitando o controle de processos complexos. • Torre servo acionada de 12 posições: Troca automática e rápida de ferramentas com 12 posições, otimizando a produtividade e reduzindo o tempo de setup. • Contra ponto hidráulico: Proporciona suporte firme para peças longas e pesadas, garantindo precisão durante as operações de usinagem. • Transportador de cavaco: Sistema automático que remove os cavacos gerados durante a operação, garantindo um ambiente de trabalho limpo e seguro. • Placa hidráulica de 3 castanhas: Fixação segura e rápida de peças, oferecendo versatilidade para usinagem de componentes de diversos tamanhos e formatos. • Sistema completo de refrigeração: Mantém a temperatura controlada das ferramentas e peças durante a usinagem, melhorando a durabilidade e o acabamento. • Sistema hidráulico completo: Garante alta potência e precisão para manuseio de peças complexas, aumentando a segurança e a estabilidade operacional. • Luzes indicadoras de trabalho: Melhoram a visibilidade e monitoramento da máquina, permitindo uma operação mais segura e eficiente. • Sistema de lubrificação: Garante a lubrificação constante dos componentes móveis, reduzindo o desgaste e prolongando a vida útil da máquina. • Carenagem completa: Protege o operador e a máquina, garantindo segurança durante todo o processo de usinagem. Acessórios Inclusos: • Presseter de Ferramentas: Equipamento opcional para ajustes rápidos e precisos das ferramentas, reduzindo o tempo de setup e aumentando a eficiência na produção. • Comando numérico Fanuc: Alternativa ao Siemens 808 D, o Fanuc oferece uma solução CNC robusta, reconhecida pela sua confiabilidade e flexibilidade em ambientes industriais. Benefícios: O Torno de Barramento Inclinado com Torre foi projetado para indústrias que necessitam de alta produtividade e precisão constante em seus processos de usinagem. Com sua torre servo acionada de 12 posições, ele permite a troca automática de ferramentas, reduzindo o tempo ocioso e acelerando o ritmo de produção. Ideal para usinar peças complexas com eficiência, essa máquina proporciona alta flexibilidade em operações diversificadas. Com opções de controle como o Siemens 808 D ou Fanuc, e recursos opcionais como o Presseter de Ferramentas, este torno é uma solução poderosa para empresas que desejam otimizar seus processos, reduzir o tempo de setup e melhorar a qualidade das peças usinadas.",
+        "features": [
+          "O Torno de Barramento Inclinado com Torre foi projetado para máxima eficiência e precisão, ideal para operações de usinagem que demandam alta produtividade. Equipado com o avançado Comando Siemens 808 D e uma torre servo acionada de 12 posições, esta máquina oferece uma excelente combinação de velocidade e flexibilidade, permitindo trocas rápidas de ferramentas e operações contínuas com mínimo tempo de parada.",
+          "Principais Características:",
+          "• Comando Siemens 808 D: Sistema de controle CNC moderno e intuitivo, que permite programação e operação precisas, facilitando o controle de processos complexos.",
+          "• Torre servo acionada de 12 posições: Troca automática e rápida de ferramentas com 12 posições, otimizando a produtividade e reduzindo o tempo de setup.",
+          "• Contra ponto hidráulico: Proporciona suporte firme para peças longas e pesadas, garantindo precisão durante as operações de usinagem.",
+          "• Transportador de cavaco: Sistema automático que remove os cavacos gerados durante a operação, garantindo um ambiente de trabalho limpo e seguro.",
+          "• Placa hidráulica de 3 castanhas: Fixação segura e rápida de peças, oferecendo versatilidade para usinagem de componentes de diversos tamanhos e formatos.",
+          "• Sistema completo de refrigeração: Mantém a temperatura controlada das ferramentas e peças durante a usinagem, melhorando a durabilidade e o acabamento.",
+          "• Sistema hidráulico completo: Garante alta potência e precisão para manuseio de peças complexas, aumentando a segurança e a estabilidade operacional.",
+          "• Luzes indicadoras de trabalho: Melhoram a visibilidade e monitoramento da máquina, permitindo uma operação mais segura e eficiente.",
+          "• Sistema de lubrificação: Garante a lubrificação constante dos componentes móveis, reduzindo o desgaste e prolongando a vida útil da máquina.",
+          "• Carenagem completa: Protege o operador e a máquina, garantindo segurança durante todo o processo de usinagem.",
+          "Acessórios Inclusos:",
+          "• Presseter de Ferramentas: Equipamento opcional para ajustes rápidos e precisos das ferramentas, reduzindo o tempo de setup e aumentando a eficiência na produção.",
+          "• Comando numérico Fanuc: Alternativa ao Siemens 808 D, o Fanuc oferece uma solução CNC robusta, reconhecida pela sua confiabilidade e flexibilidade em ambientes industriais.",
+          "Benefícios:",
+          "O Torno de Barramento Inclinado com Torre foi projetado para indústrias que necessitam de alta produtividade e precisão constante em seus processos de usinagem. Com sua torre servo acionada de 12 posições, ele permite a troca automática de ferramentas, reduzindo o tempo ocioso e acelerando o ritmo de produção. Ideal para usinar peças complexas com eficiência, essa máquina proporciona alta flexibilidade em operações diversificadas.",
+          "Com opções de controle como o Siemens 808 D ou Fanuc, e recursos opcionais como o Presseter de Ferramentas, este torno é uma solução poderosa para empresas que desejam otimizar seus processos, reduzir o tempo de setup e melhorar a qualidade das peças usinadas."
+        ],
+        "specs": [
+          [
+            "Movimento dos eixos",
+            "Guias lineares"
+          ],
+          [
+            "Diâmetro da placa hidráulica",
+            "250 mm"
+          ],
+          [
+            "Diâmetro admissível sobre o barramento",
+            "660 mm"
+          ],
+          [
+            "Diâmetro máximo torneável sobre o carro",
+            "560 mm"
+          ],
+          [
+            "Comprimento máximo entre pontas",
+            "900 mm"
+          ],
+          [
+            "Torre servo acionada",
+            "12T pos"
+          ],
+          [
+            "Passagem do eixo árvore",
+            "85 mm"
+          ],
+          [
+            "Capacidade de barras",
+            "70 mm"
+          ],
+          [
+            "Nariz do eixo árvore",
+            "A2-8"
+          ],
+          [
+            "Gama de velocidades do eixo árvore",
+            "2000 rpm"
+          ],
+          [
+            "Curso do eixo X",
+            "370 mm"
+          ],
+          [
+            "Curso do eixo Z",
+            "850 mm"
+          ],
+          [
+            "Avanço rápido X/Z",
+            "30/30 m/min"
+          ],
+          [
+            "Suporte de ferramenta externo",
+            "25x25 mm"
+          ],
+          [
+            "Acionamento do contraponto",
+            "Hidráulico"
+          ],
+          [
+            "Curso do Mangote",
+            "80 mm"
+          ],
+          [
+            "Sede interna do Mangote",
+            "MT5"
+          ],
+          [
+            "Potência do Motor do eixo",
+            "25 hp"
+          ],
+          [
+            "Dimensões da máquina",
+            "2850 x 2070x 2000 mm"
+          ],
+          [
+            "Peso da máquina",
+            "4000 kg"
+          ]
+        ],
+        "stats": [
+          [
+            "370 mm",
+            "Curso do eixo X"
+          ],
+          [
+            "660 mm",
+            "Diâmetro admissível sobre o barramento"
+          ],
+          [
+            "Guias lineares",
+            "Movimento dos eixos"
+          ]
+        ],
+        "source": "https://intercncmaquinas.com.br/?post_type=product&p=921"
+      },
+      {
+        "id": "itmc-450",
+        "wooId": 923,
+        "name": "Centro de Usinagem ITMC-450",
+        "model": "ITMC-450",
+        "category": "Centro de usinagem CNC",
+        "filter": "itmc",
+        "image": "catalog/71e11bc7eb211e2a.png",
+        "gallery": [
+          "catalog/71e11bc7eb211e2a.png",
+          "catalog/b0234679140acf4f.png",
+          "catalog/4866560f236fb8f0.png",
+          "catalog/fbc2200650956c94.png",
+          "catalog/aac79cde8de1320d.png",
+          "catalog/8c272b1d27670223.png"
+        ],
+        "tag": "LINHA ITMC",
+        "headline": "Linha ITMC",
+        "description": "– Comando Siemens 808 D; – Trocador tipo chapéu 12 ferramentas – Spindle 10.000 RPM; – Eixo arvore BT40; – Transportador de cavaco tipo – parafuso.",
+        "descriptionFull": "– Comando Siemens 808 D; – Trocador tipo chapéu 12 ferramentas – Spindle 10.000 RPM; – Eixo arvore BT40; – Transportador de cavaco tipo – parafuso. – Controle remoto MPG. – Sistema completo de refrigeração; – Sistema completo de lubrificação; – Proteção telescópicas nos Eixos X,Y e Z. – Luminária de trabalho; – Luzes indicadoras de trabalho. Itens opcionais – 4º eixo Okada 160/200/250/300 mm; – Presseter de ferramentas Renishaw; – Apalpador Renishaw; – Comando numérico Fanuc; – Comando numérico Mitsubishi M80A e M80B ; – Spindle direct driver 12000RPM – Refrigeração pelo centro da ferramenta(20bar) – Cooler de refrigeração do eixo árvore. – Transportador tipo esteira",
+        "features": [
+          "Comando Siemens 808 D",
+          "Trocador tipo chapéu 12 ferramentas",
+          "Spindle 10.000 RPM",
+          "Eixo arvore BT40",
+          "Transportador de cavaco tipo",
+          "parafuso.",
+          "Controle remoto MPG.",
+          "Sistema completo de refrigeração",
+          "Sistema completo de lubrificação",
+          "Proteção telescópicas nos",
+          "Eixos X,Y e Z.",
+          "Luminária de trabalho",
+          "Luzes indicadoras de trabalho.",
+          "4º eixo Okada 160/200/250/300 mm",
+          "Presseter de ferramentas Renishaw",
+          "Apalpador Renishaw",
+          "Comando numérico Fanuc",
+          "Comando numérico Mitsubishi M80A",
+          "Spindle direct driver 12000RPM",
+          "Refrigeração pelo centro da",
+          "ferramenta(20bar)",
+          "Cooler de refrigeração do",
+          "eixo árvore.",
+          "Transportador tipo esteira"
+        ],
+        "specs": [
+          [
+            "Mesa",
+            "800 x 260 mm"
+          ],
+          [
+            "Curso do eixo X",
+            "450 mm"
+          ],
+          [
+            "Curso do eixo Y",
+            "320 mm"
+          ],
+          [
+            "Curso do eixo Z",
+            "450 mm"
+          ],
+          [
+            "Rotação do eixo árvore",
+            "8000 rpm"
+          ],
+          [
+            "Cone do eixo árvore",
+            "BT40 mm"
+          ],
+          [
+            "Distância do nariz do eixo a superfície da mesa",
+            "90-540 mm"
+          ],
+          [
+            "Distância do centro do eixo árvore a coluna",
+            "360 mm"
+          ],
+          [
+            "Carga máxima sobre a mesa",
+            "200 kg"
+          ],
+          [
+            "Velocidade de avanço rápido dos eixos XY",
+            "15 m/min"
+          ],
+          [
+            "Velocidade de avanço rápido do eixo Z",
+            "15 m/min"
+          ],
+          [
+            "Velocidade de avanço de corte",
+            "0-10.000 m/min"
+          ],
+          [
+            "Motor Spindle",
+            "7,5 hp"
+          ],
+          [
+            "Posições do trocador de ferramentas",
+            "12 pos"
+          ],
+          [
+            "Movimentos nos 3 eixos",
+            "Guias lineares"
+          ],
+          [
+            "Precisão de posicionamento nos eixos XYZ",
+            "0,02 mm"
+          ],
+          [
+            "Precisão de repetibilidade nos eixos XYZ",
+            "0,01 mm"
+          ],
+          [
+            "Peso da máquina",
+            "2000 kg"
+          ],
+          [
+            "Dimensões da máquina",
+            "2100 x 1850 x 2200 mm"
+          ]
+        ],
+        "stats": [
+          [
+            "450 mm",
+            "Curso do eixo X"
+          ],
+          [
+            "8000 rpm",
+            "Rotação do eixo árvore"
+          ],
+          [
+            "800 x 260 mm",
+            "Mesa"
+          ]
+        ],
+        "source": "https://intercncmaquinas.com.br/?post_type=product&p=923"
+      },
+      {
+        "id": "e-itbt-360",
+        "wooId": 933,
+        "name": "Torno Barramento Inclinado - E-ITBT-360",
+        "model": "E-ITBT-360",
+        "category": "Torno CNC de barramento inclinado",
+        "filter": "itbt",
+        "image": "catalog/dda62d01e9f2fbd6.png",
+        "gallery": [
+          "catalog/dda62d01e9f2fbd6.png",
+          "catalog/b2198be4f70e1846.jpg",
+          "catalog/dd69eda69255af05.jpg",
+          "catalog/12b958eca1663e7d.jpg",
+          "catalog/891e43de62c994df.jpg",
+          "catalog/f844ea620b356e58.jpg",
+          "catalog/54c22ddf95f86393.jpg",
+          "catalog/f2367acdfb5abd25.jpg",
+          "catalog/8f701187cb33fa5b.jpg",
+          "catalog/e923ef19757dc20f.jpg",
+          "catalog/5b3fead7b26209d6.jpg",
+          "catalog/43aeec317b72aba8.jpg"
+        ],
+        "tag": "LINHA ITBT",
+        "headline": "Linha ITBT",
+        "description": "O Torno de Barramento Inclinado com Torre Elétrica é projetado para oferecer alta precisão, flexibilidade e produtividade em operações de usinagem complexas.",
+        "descriptionFull": "O Torno de Barramento Inclinado com Torre Elétrica é projetado para oferecer alta precisão, flexibilidade e produtividade em operações de usinagem complexas. Com o avançado Comando Siemens 808 D e uma torre elétrica de 8 posições, essa máquina proporciona eficiência e facilidade de operação, ideal para atender às demandas da indústria moderna. Sua placa hidráulica de 3 castanhas e contra ponto hidráulico garantem robustez e segurança no manuseio de peças. Principais Características: • Comando Siemens 808 D: Sistema CNC que permite controle preciso e eficiente das operações, facilitando a programação e otimizando a produtividade. • Contra ponto hidráulico: Oferece suporte e precisão para o manuseio de peças longas, garantindo estabilidade durante o processo de usinagem. • Torre elétrica de 8 posições: Facilita a troca automática de ferramentas, otimizando o tempo de setup e acelerando o processo de usinagem. • Transportador de cavaco: Sistema automático que remove os cavacos, mantendo o ambiente de trabalho limpo e a máquina operando com eficiência. • Placa hidráulica de 3 castanhas: Proporciona uma fixação rápida e segura das peças, ideal para operações com alta demanda. • Sistema completo de refrigeração: Mantém a temperatura das ferramentas e peças sob controle, evitando superaquecimento e garantindo a durabilidade. • Sistema hidráulico completo: Garante alta precisão e potência nas operações, tornando o torno ideal para tarefas exigentes. • Sistema de lubrificação: Assegura que as peças móveis estejam devidamente lubrificadas, reduzindo o desgaste e prolongando a vida útil da máquina. • Luzes indicadoras de trabalho: Melhoram a visibilidade das operações e garantem mais segurança para o operador. • Carenagem completa: Proporciona proteção para o operador e os componentes da máquina, garantindo a segurança durante a usinagem. Acessórios Inclusos: • Presseter de Ferramentas: Ferramenta opcional que permite ajuste rápido e preciso das ferramentas, reduzindo o tempo de setup e melhorando a produtividade. • Comando numérico Fanuc: Alternativa ao Siemens 808 D, oferecendo confiabilidade e flexibilidade em diferentes aplicações de usinagem. Benefícios: O Torno de Barramento Inclinado com Torre Elétrica é uma escolha ideal para empresas que precisam de precisão, versatilidade e alta produtividade. Sua torre elétrica de 8 posições e sistema hidráulico completo permitem uma usinagem eficiente de peças complexas, enquanto os opcionais, como o Presseter de Ferramentas e o Comando Fanuc, garantem a flexibilidade necessária para otimizar o processo produtivo. Projetado para ambientes industriais exigentes, esse torno oferece uma combinação perfeita de tecnologia avançada e facilidade de operação, garantindo resultados precisos e maior eficiência em cada usinagem.",
+        "features": [
+          "O Torno de Barramento Inclinado com Torre Elétrica é projetado para oferecer alta precisão, flexibilidade e produtividade em operações de usinagem complexas. Com o avançado Comando Siemens 808 D e uma torre elétrica de 8 posições, essa máquina proporciona eficiência e facilidade de operação, ideal para atender às demandas da indústria moderna. Sua placa hidráulica de 3 castanhas e contra ponto hidráulico garantem robustez e segurança no manuseio de peças.",
+          "Principais Características:",
+          "• Comando Siemens 808 D: Sistema CNC que permite controle preciso e eficiente das operações, facilitando a programação e otimizando a produtividade.",
+          "• Contra ponto hidráulico: Oferece suporte e precisão para o manuseio de peças longas, garantindo estabilidade durante o processo de usinagem.",
+          "• Torre elétrica de 8 posições: Facilita a troca automática de ferramentas, otimizando o tempo de setup e acelerando o processo de usinagem.",
+          "• Transportador de cavaco: Sistema automático que remove os cavacos, mantendo o ambiente de trabalho limpo e a máquina operando com eficiência.",
+          "• Placa hidráulica de 3 castanhas: Proporciona uma fixação rápida e segura das peças, ideal para operações com alta demanda.",
+          "• Sistema completo de refrigeração: Mantém a temperatura das ferramentas e peças sob controle, evitando superaquecimento e garantindo a durabilidade.",
+          "• Sistema hidráulico completo: Garante alta precisão e potência nas operações, tornando o torno ideal para tarefas exigentes.",
+          "• Sistema de lubrificação: Assegura que as peças móveis estejam devidamente lubrificadas, reduzindo o desgaste e prolongando a vida útil da máquina.",
+          "• Luzes indicadoras de trabalho: Melhoram a visibilidade das operações e garantem mais segurança para o operador.",
+          "• Carenagem completa: Proporciona proteção para o operador e os componentes da máquina, garantindo a segurança durante a usinagem.",
+          "Acessórios Inclusos:",
+          "• Presseter de Ferramentas: Ferramenta opcional que permite ajuste rápido e preciso das ferramentas, reduzindo o tempo de setup e melhorando a produtividade.",
+          "• Comando numérico Fanuc: Alternativa ao Siemens 808 D, oferecendo confiabilidade e flexibilidade em diferentes aplicações de usinagem.",
+          "Benefícios:",
+          "O Torno de Barramento Inclinado com Torre Elétrica é uma escolha ideal para empresas que precisam de precisão, versatilidade e alta produtividade. Sua torre elétrica de 8 posições e sistema hidráulico completo permitem uma usinagem eficiente de peças complexas, enquanto os opcionais, como o Presseter de Ferramentas e o Comando Fanuc, garantem a flexibilidade necessária para otimizar o processo produtivo.",
+          "Projetado para ambientes industriais exigentes, esse torno oferece uma combinação perfeita de tecnologia avançada e facilidade de operação, garantindo resultados precisos e maior eficiência em cada usinagem."
+        ],
+        "specs": [
+          [
+            "Movimento dos eixos",
+            "Guias lineares"
+          ],
+          [
+            "Diâmetro da placa hidráulica",
+            "200 mm"
+          ],
+          [
+            "Diâmetro admissível sobre o barramento",
+            "360 mm"
+          ],
+          [
+            "Diâmetro máximo torneável sobre o carro",
+            "180 mm"
+          ],
+          [
+            "Comprimento máximo entre pontas",
+            "500 mm"
+          ],
+          [
+            "Torre Porta Ferramenta",
+            "8T pos"
+          ],
+          [
+            "Passagem do eixo árvore",
+            "66 mm"
+          ],
+          [
+            "Capacidade de barras",
+            "50 mm"
+          ],
+          [
+            "Nariz do eixo árvore",
+            "A2-6"
+          ],
+          [
+            "Gama de velocidades do eixo árvore",
+            "4000 rpm"
+          ],
+          [
+            "Curso do eixo X",
+            "210 mm"
+          ],
+          [
+            "Curso do eixo Z",
+            "500 mm"
+          ],
+          [
+            "Avanço rápido X/Z",
+            "25/25 m/min"
+          ],
+          [
+            "Suporte de ferramenta externo",
+            "20x20 mm"
+          ],
+          [
+            "Acionamento do contraponto",
+            "Hidráulico"
+          ],
+          [
+            "Curso do mangote",
+            "80 mm"
+          ],
+          [
+            "Sede interna do mangote",
+            "MT4"
+          ],
+          [
+            "Potência do motor do eixo",
+            "10 hp"
+          ],
+          [
+            "Dimensões da máquina",
+            "2700 x 1550 x 1700 mm"
+          ],
+          [
+            "Peso da máquina",
+            "2900 kg"
+          ]
+        ],
+        "stats": [
+          [
+            "210 mm",
+            "Curso do eixo X"
+          ],
+          [
+            "360 mm",
+            "Diâmetro admissível sobre o barramento"
+          ],
+          [
+            "Guias lineares",
+            "Movimento dos eixos"
+          ]
+        ],
+        "source": "https://intercncmaquinas.com.br/?post_type=product&p=933"
+      },
+      {
+        "id": "e-itbt-400",
+        "wooId": 934,
+        "name": "Torno Barramento Inclinado - E-ITBT-400",
+        "model": "E-ITBT-400",
+        "category": "Torno CNC de barramento inclinado",
+        "filter": "itbt",
+        "image": "catalog/9a94876ddff5790f.jpg",
+        "gallery": [
+          "catalog/9a94876ddff5790f.jpg"
+        ],
+        "tag": "LINHA ITBT",
+        "headline": "Linha ITBT",
+        "description": "O Torno de Barramento Inclinado com Torre Elétrica é projetado para oferecer alta precisão, flexibilidade e produtividade em operações de usinagem complexas.",
+        "descriptionFull": "O Torno de Barramento Inclinado com Torre Elétrica é projetado para oferecer alta precisão, flexibilidade e produtividade em operações de usinagem complexas. Com o avançado Comando Siemens 808 D e uma torre elétrica de 8 posições, essa máquina proporciona eficiência e facilidade de operação, ideal para atender às demandas da indústria moderna. Sua placa hidráulica de 3 castanhas e contra ponto hidráulico garantem robustez e segurança no manuseio de peças. Principais Características: Comando Siemens 808 D: Sistema CNC que permite controle preciso e eficiente das operações, facilitando a programação e otimizando a produtividade. Contra ponto hidráulico: Oferece suporte e precisão para o manuseio de peças longas, garantindo estabilidade durante o processo de usinagem. Torre elétrica de 8 posições: Facilita a troca automática de ferramentas, otimizando o tempo de setup e acelerando o processo de usinagem. Placa hidráulica de 3 castanhas: Proporciona uma fixação rápida e segura das peças, ideal para operações com alta demanda. Sistema completo de refrigeração: Mantém a temperatura das ferramentas e peças sob controle, evitando superaquecimento e garantindo a durabilidade. Sistema hidráulico completo: Garante alta precisão e potência nas operações, tornando o torno ideal para tarefas exigentes. Sistema de lubrificação: Assegura que as peças móveis estejam devidamente lubrificadas, reduzindo o desgaste e prolongando a vida útil da máquina. Luzes indicadoras de trabalho: Melhoram a visibilidade das operações e garantem mais segurança para o operador Carenagem completa: Proporciona proteção para o operador e os componentes da máquina, garantindo a segurança durante a usinagem. Acessórios opcionais: Transportador de cavaco: Sistema automático que remove os cavacos, mantendo o ambiente de trabalho limpo e a máquina operando com eficiência. Presseter de Ferramentas: Ferramenta opcional que permite ajuste rápido e preciso das ferramentas, reduzindo o tempo de setup e melhorando a produtividade. Comando numérico Fanuc: Alternativa ao Siemens 808 D, oferecendo confiabilidade e flexibilidade em diferentes aplicações de usinagem. Benefícios: O Torno de Barramento Inclinado com Torre Elétrica é uma escolha ideal para empresas que precisam de precisão, versatilidade e alta produtividade. Sua torre elétrica de 8 posições e sistema hidráulico completo permitem uma usinagem eficiente de peças complexas, enquanto os opcionais, como o Presseter de Ferramentas e o Comando Fanuc, garantem a flexibilidade necessária para otimizar o processo produtivo. Projetado para ambientes industriais exigentes, esse torno oferece uma combinação perfeita de tecnologia avançada e facilidade de operação, garantindo resultados precisos e maior eficiência em cada usinagem.",
+        "features": [
+          "O Torno de Barramento Inclinado com Torre Elétrica é projetado para oferecer alta precisão, flexibilidade e produtividade em operações de usinagem complexas. Com o avançado Comando Siemens 808 D e uma torre elétrica de 8 posições, essa máquina proporciona eficiência e facilidade de operação, ideal para atender às demandas da indústria moderna. Sua placa hidráulica de 3 castanhas e contra ponto hidráulico garantem robustez e segurança no manuseio de peças.",
+          "Principais Características:",
+          "Comando Siemens 808 D: Sistema CNC que permite controle preciso e eficiente das operações, facilitando a programação e otimizando a produtividade.",
+          "Contra ponto hidráulico: Oferece suporte e precisão para o manuseio de peças longas, garantindo estabilidade durante o processo de usinagem.",
+          "Torre elétrica de 8 posições: Facilita a troca automática de ferramentas, otimizando o tempo de setup e acelerando o processo de usinagem.",
+          "Placa hidráulica de 3 castanhas: Proporciona uma fixação rápida e segura das peças, ideal para operações com alta demanda.",
+          "Sistema completo de refrigeração: Mantém a temperatura das ferramentas e peças sob controle, evitando superaquecimento e garantindo a durabilidade.",
+          "Sistema hidráulico completo: Garante alta precisão e potência nas operações, tornando o torno ideal para tarefas exigentes.",
+          "Sistema de lubrificação: Assegura que as peças móveis estejam devidamente lubrificadas, reduzindo o desgaste e prolongando a vida útil da máquina.",
+          "Luzes indicadoras de trabalho: Melhoram a visibilidade das operações e garantem mais segurança para o operador",
+          "Carenagem completa: Proporciona proteção para o operador e os componentes da máquina, garantindo a segurança durante a usinagem.",
+          "Acessórios opcionais:",
+          "Transportador de cavaco: Sistema automático que remove os cavacos, mantendo o ambiente de trabalho limpo e a máquina operando com eficiência.",
+          "Presseter de Ferramentas: Ferramenta opcional que permite ajuste rápido e preciso das ferramentas, reduzindo o tempo de setup e melhorando a produtividade.",
+          "Comando numérico Fanuc: Alternativa ao Siemens 808 D, oferecendo confiabilidade e flexibilidade em diferentes aplicações de usinagem.",
+          "Benefícios:",
+          "O Torno de Barramento Inclinado com Torre Elétrica é uma escolha ideal para empresas que precisam de precisão, versatilidade e alta produtividade. Sua torre elétrica de 8 posições e sistema hidráulico completo permitem uma usinagem eficiente de peças complexas, enquanto os opcionais, como o Presseter de Ferramentas e o Comando Fanuc, garantem a flexibilidade necessária para otimizar o processo produtivo.",
+          "Projetado para ambientes industriais exigentes, esse torno oferece uma combinação perfeita de tecnologia avançada e facilidade de operação, garantindo resultados precisos e maior eficiência em cada usinagem."
+        ],
+        "specs": [
+          [
+            "Movimento dos eixos",
+            "Guias lineares"
+          ],
+          [
+            "Diâmetro da placa hidráulica",
+            "200 OPC 250 mm"
+          ],
+          [
+            "Diâmetro admissível sobre o barramento",
+            "450 mm"
+          ],
+          [
+            "Diâmetro máximo torneável sobre o carro",
+            "220 mm"
+          ],
+          [
+            "Comprimento máximo entre pontas",
+            "500 mm"
+          ],
+          [
+            "Torre Porta Ferramenta",
+            "8T pos"
+          ],
+          [
+            "Passagem do eixo árvore",
+            "66 mm"
+          ],
+          [
+            "Capacidade de barras",
+            "50 mm"
+          ],
+          [
+            "Nariz do eixo árvore",
+            "A2-6"
+          ],
+          [
+            "Gama de velocidades do eixo árvore",
+            "4000 rpm"
+          ],
+          [
+            "Curso do eixo X",
+            "210 mm"
+          ],
+          [
+            "Curso do eixo Z",
+            "500 mm"
+          ],
+          [
+            "Avanço rápido X/Z",
+            "25/25 m/min"
+          ],
+          [
+            "Suporte de ferramenta externo",
+            "25x25 mm"
+          ],
+          [
+            "Acionamento do contraponto",
+            "Hidráulico"
+          ],
+          [
+            "Curso do mangote",
+            "80 mm"
+          ],
+          [
+            "Sede interna do mangote",
+            "MT4"
+          ],
+          [
+            "Potência do motor do eixo",
+            "15 hp"
+          ],
+          [
+            "Dimensões da máquina",
+            "2700 x 1730 x 1780 mm"
+          ],
+          [
+            "Peso da máquina",
+            "3500 kg"
+          ]
+        ],
+        "stats": [
+          [
+            "210 mm",
+            "Curso do eixo X"
+          ],
+          [
+            "450 mm",
+            "Diâmetro admissível sobre o barramento"
+          ],
+          [
+            "Guias lineares",
+            "Movimento dos eixos"
+          ]
+        ],
+        "source": "https://intercncmaquinas.com.br/?post_type=product&p=934"
+      },
+      {
+        "id": "e-itbt-500",
+        "wooId": 935,
+        "name": "Torno Barramento Inclinado - E-ITBT-500",
+        "model": "E-ITBT-500",
+        "category": "Torno CNC de barramento inclinado",
+        "filter": "itbt",
+        "image": "catalog/354f8488f41593b2.jpg",
+        "gallery": [
+          "catalog/354f8488f41593b2.jpg"
+        ],
+        "tag": "LINHA ITBT",
+        "headline": "Linha ITBT",
+        "description": "O Torno de Barramento Inclinado com Torre Elétrica é projetado para oferecer alta precisão, flexibilidade e produtividade em operações de usinagem complexas.",
+        "descriptionFull": "O Torno de Barramento Inclinado com Torre Elétrica é projetado para oferecer alta precisão, flexibilidade e produtividade em operações de usinagem complexas. Com o avançado Comando Siemens 808 D e uma torre elétrica de 8 posições, essa máquina proporciona eficiência e facilidade de operação, ideal para atender às demandas da indústria moderna. Sua placa hidráulica de 3 castanhas e contra ponto hidráulico garantem robustez e segurança no manuseio de peças. Principais Características: Comando Siemens 808 D: Sistema CNC que permite controle preciso e eficiente das operações, facilitando a programação e otimizando a produtividade. Contra ponto hidráulico: Oferece suporte e precisão para o manuseio de peças longas, garantindo estabilidade durante o processo de usinagem. Torre elétrica de 8 posições: Facilita a troca automática de ferramentas, otimizando o tempo de setup e acelerando o processo de usinagem. Placa hidráulica de 3 castanhas: Proporciona uma fixação rápida e segura das peças, ideal para operações com alta demanda. Sistema completo de refrigeração: Mantém a temperatura das ferramentas e peças sob controle, evitando superaquecimento e garantindo a durabilidade. Sistema hidráulico completo: Garante alta precisão e potência nas operações, tornando o torno ideal para tarefas exigentes. Sistema de lubrificação: Assegura que as peças móveis estejam devidamente lubrificadas, reduzindo o desgaste e prolongando a vida útil da máquina. Luzes indicadoras de trabalho: Melhoram a visibilidade das operações e garantem mais segurança para o operador Carenagem completa: Proporciona proteção para o operador e os componentes da máquina, garantindo a segurança durante a usinagem. Acessórios opcionais: Transportador de cavaco: Sistema automático que remove os cavacos, mantendo o ambiente de trabalho limpo e a máquina operando com eficiência. Presseter de Ferramentas: Ferramenta opcional que permite ajuste rápido e preciso das ferramentas, reduzindo o tempo de setup e melhorando a produtividade. Comando numérico Fanuc: Alternativa ao Siemens 808 D, oferecendo confiabilidade e flexibilidade em diferentes aplicações de usinagem. Benefícios: O Torno de Barramento Inclinado com Torre Elétrica é uma escolha ideal para empresas que precisam de precisão, versatilidade e alta produtividade. Sua torre elétrica de 8 posições e sistema hidráulico completo permitem uma usinagem eficiente de peças complexas, enquanto os opcionais, como o Presseter de Ferramentas e o Comando Fanuc, garantem a flexibilidade necessária para otimizar o processo produtivo. Projetado para ambientes industriais exigentes, esse torno oferece uma combinação perfeita de tecnologia avançada e facilidade de operação, garantindo resultados precisos e maior eficiência em cada usinagem.",
+        "features": [
+          "O Torno de Barramento Inclinado com Torre Elétrica é projetado para oferecer alta precisão, flexibilidade e produtividade em operações de usinagem complexas. Com o avançado Comando Siemens 808 D e uma torre elétrica de 8 posições, essa máquina proporciona eficiência e facilidade de operação, ideal para atender às demandas da indústria moderna. Sua placa hidráulica de 3 castanhas e contra ponto hidráulico garantem robustez e segurança no manuseio de peças.",
+          "Principais Características:",
+          "Comando Siemens 808 D: Sistema CNC que permite controle preciso e eficiente das operações, facilitando a programação e otimizando a produtividade.",
+          "Contra ponto hidráulico: Oferece suporte e precisão para o manuseio de peças longas, garantindo estabilidade durante o processo de usinagem.",
+          "Torre elétrica de 8 posições: Facilita a troca automática de ferramentas, otimizando o tempo de setup e acelerando o processo de usinagem.",
+          "Placa hidráulica de 3 castanhas: Proporciona uma fixação rápida e segura das peças, ideal para operações com alta demanda.",
+          "Sistema completo de refrigeração: Mantém a temperatura das ferramentas e peças sob controle, evitando superaquecimento e garantindo a durabilidade.",
+          "Sistema hidráulico completo: Garante alta precisão e potência nas operações, tornando o torno ideal para tarefas exigentes.",
+          "Sistema de lubrificação: Assegura que as peças móveis estejam devidamente lubrificadas, reduzindo o desgaste e prolongando a vida útil da máquina.",
+          "Luzes indicadoras de trabalho: Melhoram a visibilidade das operações e garantem mais segurança para o operador",
+          "Carenagem completa: Proporciona proteção para o operador e os componentes da máquina, garantindo a segurança durante a usinagem.",
+          "Acessórios opcionais:",
+          "Transportador de cavaco: Sistema automático que remove os cavacos, mantendo o ambiente de trabalho limpo e a máquina operando com eficiência.",
+          "Presseter de Ferramentas: Ferramenta opcional que permite ajuste rápido e preciso das ferramentas, reduzindo o tempo de setup e melhorando a produtividade.",
+          "Comando numérico Fanuc: Alternativa ao Siemens 808 D, oferecendo confiabilidade e flexibilidade em diferentes aplicações de usinagem.",
+          "Benefícios:",
+          "O Torno de Barramento Inclinado com Torre Elétrica é uma escolha ideal para empresas que precisam de precisão, versatilidade e alta produtividade. Sua torre elétrica de 8 posições e sistema hidráulico completo permitem uma usinagem eficiente de peças complexas, enquanto os opcionais, como o Presseter de Ferramentas e o Comando Fanuc, garantem a flexibilidade necessária para otimizar o processo produtivo.",
+          "Projetado para ambientes industriais exigentes, esse torno oferece uma combinação perfeita de tecnologia avançada e facilidade de operação, garantindo resultados precisos e maior eficiência em cada usinagem."
+        ],
+        "specs": [
+          [
+            "Movimento dos eixos",
+            "Guias lineares"
+          ],
+          [
+            "Diâmetro da placa hidráulica",
+            "250 OPC 250 mm"
+          ],
+          [
+            "Diâmetro admissível sobre o barramento",
+            "550 mm"
+          ],
+          [
+            "Diâmetro máximo torneável sobre o carro",
+            "250 mm"
+          ],
+          [
+            "Comprimento máximo entre pontas",
+            "750 mm"
+          ],
+          [
+            "Torre Porta Ferramenta",
+            "8T pos"
+          ],
+          [
+            "Passagem do eixo árvore",
+            "66 OPC 86 mm"
+          ],
+          [
+            "Capacidade de barras",
+            "50 OPC 70 mm"
+          ],
+          [
+            "Nariz do eixo árvore",
+            "A2-6 OPC A2-8"
+          ],
+          [
+            "Gama de velocidades do eixo árvore",
+            "3000 rpm"
+          ],
+          [
+            "Curso do eixo X",
+            "250 mm"
+          ],
+          [
+            "Curso do eixo Z",
+            "700 mm"
+          ],
+          [
+            "Avanço rápido X/Z",
+            "20/20 m/min"
+          ],
+          [
+            "Suporte de ferramenta externo",
+            "25x25 mm"
+          ],
+          [
+            "Acionamento do contraponto",
+            "Hidráulico"
+          ],
+          [
+            "Curso do mangote",
+            "80 mm"
+          ],
+          [
+            "Sede interna do mangote",
+            "MT4"
+          ],
+          [
+            "Potência do motor do eixo",
+            "20 hp"
+          ],
+          [
+            "Dimensões da máquina",
+            "2950 x 1780 x 1850 mm"
+          ],
+          [
+            "Peso da máquina",
+            "4200 kg"
+          ]
+        ],
+        "stats": [
+          [
+            "250 mm",
+            "Curso do eixo X"
+          ],
+          [
+            "550 mm",
+            "Diâmetro admissível sobre o barramento"
+          ],
+          [
+            "Guias lineares",
+            "Movimento dos eixos"
+          ]
+        ],
+        "source": "https://intercncmaquinas.com.br/?post_type=product&p=935"
+      },
+      {
+        "id": "e-itbt-600",
+        "wooId": 936,
+        "name": "Torno Barramento Inclinado - E-ITBT-600",
+        "model": "E-ITBT-600",
+        "category": "Torno CNC de barramento inclinado",
+        "filter": "itbt",
+        "image": "catalog/944034b111942c42.jpg",
+        "gallery": [
+          "catalog/944034b111942c42.jpg"
+        ],
+        "tag": "LINHA ITBT",
+        "headline": "Linha ITBT",
+        "description": "O Torno de Barramento Inclinado com Torre Elétrica é projetado para oferecer alta precisão, flexibilidade e produtividade em operações de usinagem complexas.",
+        "descriptionFull": "O Torno de Barramento Inclinado com Torre Elétrica é projetado para oferecer alta precisão, flexibilidade e produtividade em operações de usinagem complexas. Com o avançado Comando Siemens 808 D e uma torre elétrica de 8 posições, essa máquina proporciona eficiência e facilidade de operação, ideal para atender às demandas da indústria moderna. Sua placa hidráulica de 3 castanhas e contra ponto hidráulico garantem robustez e segurança no manuseio de peças. Principais Características: Comando Siemens 808 D: Sistema CNC que permite controle preciso e eficiente das operações, facilitando a programação e otimizando a produtividade. Contra ponto hidráulico: Oferece suporte e precisão para o manuseio de peças longas, garantindo estabilidade durante o processo de usinagem. Torre elétrica de 8 posições: Facilita a troca automática de ferramentas, otimizando o tempo de setup e acelerando o processo de usinagem. Placa hidráulica de 3 castanhas: Proporciona uma fixação rápida e segura das peças, ideal para operações com alta demanda. Sistema completo de refrigeração: Mantém a temperatura das ferramentas e peças sob controle, evitando superaquecimento e garantindo a durabilidade. Sistema hidráulico completo: Garante alta precisão e potência nas operações, tornando o torno ideal para tarefas exigentes. Sistema de lubrificação: Assegura que as peças móveis estejam devidamente lubrificadas, reduzindo o desgaste e prolongando a vida útil da máquina. Luzes indicadoras de trabalho: Melhoram a visibilidade das operações e garantem mais segurança para o operador Carenagem completa: Proporciona proteção para o operador e os componentes da máquina, garantindo a segurança durante a usinagem. Acessórios opcionais: Transportador de cavaco: Sistema automático que remove os cavacos, mantendo o ambiente de trabalho limpo e a máquina operando com eficiência. Presseter de Ferramentas: Ferramenta opcional que permite ajuste rápido e preciso das ferramentas, reduzindo o tempo de setup e melhorando a produtividade. Comando numérico Fanuc: Alternativa ao Siemens 808 D, oferecendo confiabilidade e flexibilidade em diferentes aplicações de usinagem. Benefícios: O Torno de Barramento Inclinado com Torre Elétrica é uma escolha ideal para empresas que precisam de precisão, versatilidade e alta produtividade. Sua torre elétrica de 8 posições e sistema hidráulico completo permitem uma usinagem eficiente de peças complexas, enquanto os opcionais, como o Presseter de Ferramentas e o Comando Fanuc, garantem a flexibilidade necessária para otimizar o processo produtivo. Projetado para ambientes industriais exigentes, esse torno oferece uma combinação perfeita de tecnologia avançada e facilidade de operação, garantindo resultados precisos e maior eficiência em cada usinagem.",
+        "features": [
+          "O Torno de Barramento Inclinado com Torre Elétrica é projetado para oferecer alta precisão, flexibilidade e produtividade em operações de usinagem complexas. Com o avançado Comando Siemens 808 D e uma torre elétrica de 8 posições, essa máquina proporciona eficiência e facilidade de operação, ideal para atender às demandas da indústria moderna. Sua placa hidráulica de 3 castanhas e contra ponto hidráulico garantem robustez e segurança no manuseio de peças.",
+          "Principais Características:",
+          "Comando Siemens 808 D: Sistema CNC que permite controle preciso e eficiente das operações, facilitando a programação e otimizando a produtividade.",
+          "Contra ponto hidráulico: Oferece suporte e precisão para o manuseio de peças longas, garantindo estabilidade durante o processo de usinagem.",
+          "Torre elétrica de 8 posições: Facilita a troca automática de ferramentas, otimizando o tempo de setup e acelerando o processo de usinagem.",
+          "Placa hidráulica de 3 castanhas: Proporciona uma fixação rápida e segura das peças, ideal para operações com alta demanda.",
+          "Sistema completo de refrigeração: Mantém a temperatura das ferramentas e peças sob controle, evitando superaquecimento e garantindo a durabilidade.",
+          "Sistema hidráulico completo: Garante alta precisão e potência nas operações, tornando o torno ideal para tarefas exigentes.",
+          "Sistema de lubrificação: Assegura que as peças móveis estejam devidamente lubrificadas, reduzindo o desgaste e prolongando a vida útil da máquina.",
+          "Luzes indicadoras de trabalho: Melhoram a visibilidade das operações e garantem mais segurança para o operador",
+          "Carenagem completa: Proporciona proteção para o operador e os componentes da máquina, garantindo a segurança durante a usinagem.",
+          "Acessórios opcionais:",
+          "Transportador de cavaco: Sistema automático que remove os cavacos, mantendo o ambiente de trabalho limpo e a máquina operando com eficiência.",
+          "Presseter de Ferramentas: Ferramenta opcional que permite ajuste rápido e preciso das ferramentas, reduzindo o tempo de setup e melhorando a produtividade.",
+          "Comando numérico Fanuc: Alternativa ao Siemens 808 D, oferecendo confiabilidade e flexibilidade em diferentes aplicações de usinagem.",
+          "Benefícios:",
+          "O Torno de Barramento Inclinado com Torre Elétrica é uma escolha ideal para empresas que precisam de precisão, versatilidade e alta produtividade. Sua torre elétrica de 8 posições e sistema hidráulico completo permitem uma usinagem eficiente de peças complexas, enquanto os opcionais, como o Presseter de Ferramentas e o Comando Fanuc, garantem a flexibilidade necessária para otimizar o processo produtivo.",
+          "Projetado para ambientes industriais exigentes, esse torno oferece uma combinação perfeita de tecnologia avançada e facilidade de operação, garantindo resultados precisos e maior eficiência em cada usinagem."
+        ],
+        "specs": [
+          [
+            "Movimento dos eixos",
+            "Guias lineares"
+          ],
+          [
+            "Diâmetro da placa hidráulica",
+            "250 mm"
+          ],
+          [
+            "Diâmetro admissível sobre o barramento",
+            "630 mm"
+          ],
+          [
+            "Diâmetro máximo torneável sobre o carro",
+            "300 mm"
+          ],
+          [
+            "Comprimento máximo entre pontas",
+            "1000 mm"
+          ],
+          [
+            "Torre Porta Ferramenta",
+            "8T pos"
+          ],
+          [
+            "Passagem do eixo árvore",
+            "86 mm"
+          ],
+          [
+            "Capacidade de barras",
+            "70 mm"
+          ],
+          [
+            "Nariz do eixo árvore",
+            "A2-8"
+          ],
+          [
+            "Gama de velocidades do eixo árvore",
+            "3000 rpm"
+          ],
+          [
+            "Curso do eixo X",
+            "300 mm"
+          ],
+          [
+            "Curso do eixo Z",
+            "1000 mm"
+          ],
+          [
+            "Avanço rápido X/Z",
+            "20/20 m/min"
+          ],
+          [
+            "Suporte de ferramenta externo",
+            "25x25 mm"
+          ],
+          [
+            "Acionamento do contraponto",
+            "Hidráulico"
+          ],
+          [
+            "Curso do mangote",
+            "80 mm"
+          ],
+          [
+            "Sede interna do mangote",
+            "MT4"
+          ],
+          [
+            "Potência do motor do eixo",
+            "20 hp"
+          ],
+          [
+            "Dimensões da máquina",
+            "3450 x 1780 x 1950 mm"
+          ],
+          [
+            "Peso da máquina",
+            "4900 kg"
+          ]
+        ],
+        "stats": [
+          [
+            "300 mm",
+            "Curso do eixo X"
+          ],
+          [
+            "630 mm",
+            "Diâmetro admissível sobre o barramento"
+          ],
+          [
+            "Guias lineares",
+            "Movimento dos eixos"
+          ]
+        ],
+        "source": "https://intercncmaquinas.com.br/?post_type=product&p=936"
+      },
+      {
+        "id": "itx-exemplo",
+        "wooId": null,
+        "isExample": true,
+        "name": "Linha ITX - Produto de exemplo",
+        "model": "ITX",
+        "category": "Linha ITX",
+        "filter": "itx",
+        "image": "itx-exemplo.svg",
+        "gallery": [
+          "itx-exemplo.svg"
+        ],
+        "tag": "PRODUTO DE EXEMPLO",
+        "headline": "Conheça a linha ITX.",
+        "description": "Produto de exemplo da linha ITX. Os modelos, imagens e dados técnicos serão adicionados em breve.",
+        "descriptionFull": "Produto de exemplo da linha ITX.",
+        "features": [
+          "Cadastro de demonstração da linha ITX",
+          "Modelo e configuração a definir",
+          "Converse com a equipe para saber mais sobre esta linha"
+        ],
+        "specs": [
+          [
+            "Modelo",
+            "Exemplo de apresentação"
+          ],
+          [
+            "Configuração",
+            "A definir"
+          ],
+          [
+            "Dados técnicos",
+            "Em breve"
+          ]
+        ],
+        "stats": [
+          [
+            "Em breve",
+            "Modelos da linha"
+          ],
+          [
+            "A definir",
+            "Configuração"
+          ],
+          [
+            "Sob consulta",
+            "Mais informações"
+          ]
+        ],
+        "source": ""
+      }
+    ],
+    "categories": [
+      [
+        "itmc",
+        "Linha ITMC",
+        "itmc-650.webp"
+      ],
+      [
+        "itb",
+        "Linha ITB",
+        "itb-420.webp"
+      ],
+      [
+        "itbt",
+        "Linha ITBT",
+        "inclinado.webp"
+      ],
+      [
+        "itx",
+        "Linha ITX",
+        "itx-exemplo.svg"
+      ]
+    ]
+  },
+  "files": {
+    "itmc-800/principal.png": {
+      "original": "assets/catalog/35e315584c0370e2.png",
+      "sha256": "362991181ffd82548a5a64f4bac6777cf467755b9f24bf364afcdf3ab34a31a3"
+    },
+    "itmc-650/principal.png": {
+      "original": "assets/catalog/a6630b763702f2f8.png",
+      "sha256": "27809869e98df80f8aff11e05714ebf4d7f7a69f553c835fda090bc065b25d84"
+    },
+    "itmc-650/galeria-1.png": {
+      "original": "assets/catalog/4866560f236fb8f0.png",
+      "sha256": "7bd974cc372d25172c8fcdda173084286eb645103f38ce342780f1873ac571b2"
+    },
+    "itmc-650/galeria-2.png": {
+      "original": "assets/catalog/1be3ee26b9a14277.png",
+      "sha256": "e624a50833e8d735f9050d61280518be22f152355347e42a772bbc011abf967e"
+    },
+    "itmc-650/galeria-3.png": {
+      "original": "assets/catalog/ff98bb5de7423811.png",
+      "sha256": "25a4b20ebc98a8783b08c648ab964e075f7d093c6b5ad82167b91513cc0e52af"
+    },
+    "itmc-1100/principal.png": {
+      "original": "assets/catalog/fcf186bfde4a4a25.png",
+      "sha256": "decd88ea8b7d8fdcc9ccf7e6df91edf0651e32f6ecc087c82b19ab8ddfa5209f"
+    },
+    "itmc-1100/galeria-1.png": {
+      "original": "assets/catalog/4866560f236fb8f0.png",
+      "sha256": "7bd974cc372d25172c8fcdda173084286eb645103f38ce342780f1873ac571b2"
+    },
+    "itmc-1100/galeria-2.png": {
+      "original": "assets/catalog/1be3ee26b9a14277.png",
+      "sha256": "e624a50833e8d735f9050d61280518be22f152355347e42a772bbc011abf967e"
+    },
+    "itmc-1300/principal.png": {
+      "original": "assets/catalog/7b895bc4d84302ac.png",
+      "sha256": "05dc96116961d9f14c4ce7ace6b76bcf4372936de215729ca7aa3e384b7daf02"
+    },
+    "itmc-1300/galeria-1.png": {
+      "original": "assets/catalog/4866560f236fb8f0.png",
+      "sha256": "7bd974cc372d25172c8fcdda173084286eb645103f38ce342780f1873ac571b2"
+    },
+    "itmc-1300/galeria-2.png": {
+      "original": "assets/catalog/1be3ee26b9a14277.png",
+      "sha256": "e624a50833e8d735f9050d61280518be22f152355347e42a772bbc011abf967e"
+    },
+    "itmc-1500/principal.png": {
+      "original": "assets/catalog/447ef3f66486e28b.png",
+      "sha256": "aa91f4119f9204b4a19b5c1897088b794b2b5f44e08fe1786eeb64d6ed6dd00e"
+    },
+    "itmc-1500/galeria-1.png": {
+      "original": "assets/catalog/4866560f236fb8f0.png",
+      "sha256": "7bd974cc372d25172c8fcdda173084286eb645103f38ce342780f1873ac571b2"
+    },
+    "itmc-1500/galeria-2.png": {
+      "original": "assets/catalog/1be3ee26b9a14277.png",
+      "sha256": "e624a50833e8d735f9050d61280518be22f152355347e42a772bbc011abf967e"
+    },
+    "itb-150/principal.png": {
+      "original": "assets/catalog/26c1b83ca808a2be.png",
+      "sha256": "67e74cdd376b2c2ffe0876187340470f04bc7375d0f4119e89c405862b017d01"
+    },
+    "itbt-400/principal.png": {
+      "original": "assets/catalog/ef2feac99a5b8b7e.png",
+      "sha256": "f72702e5f9c318f13a477a6479f6787dd001963293a06135fafc079b62b58e99"
+    },
+    "itb-200-500/principal.webp": {
+      "original": "assets/catalog/f45616bd31398f4a.webp",
+      "sha256": "5da1bcf1200b068b12f1c32071ccaca58280850fe6712a86cdbfc5466534e5c5"
+    },
+    "itb-200-500/galeria-1.jpg": {
+      "original": "assets/catalog/9c857810f57172a2.jpg",
+      "sha256": "18040dc78bddefbeb555568d6e2ac885be96023866d67363e3ea09c5b12d4ac6"
+    },
+    "itb-200-500/galeria-2.jpg": {
+      "original": "assets/catalog/4eea42f565888daa.jpg",
+      "sha256": "6da0729302bb5c202944587eeced7c713e739841864849a5c3d6a461159b1543"
+    },
+    "itb-200-500/galeria-3.jpg": {
+      "original": "assets/catalog/db04ec23a491e468.jpg",
+      "sha256": "f6c97d6ceff20e398736540d4c8a4b658c2827b37da2a214db5742a3a78c5600"
+    },
+    "itb-200-500/galeria-4.jpg": {
+      "original": "assets/catalog/a2dfe3be5bbefdae.jpg",
+      "sha256": "6205e7c958573bba2cd773e56cc7f50be585311a656328de40c98c5f8fd6679f"
+    },
+    "itb-200-500/galeria-5.jpg": {
+      "original": "assets/catalog/7e16c907559939a4.jpg",
+      "sha256": "d5cf7144a10471fc48bddc76155e268442bd0db7c85853f4bb368084a7ddd448"
+    },
+    "itb-200-500/galeria-6.jpg": {
+      "original": "assets/catalog/82f4838517356731.jpg",
+      "sha256": "0101340657fbde8a409b4de23e02a43ed2aa60c2e021ea6790573101b5d9f219"
+    },
+    "itb-280-1000/principal.png": {
+      "original": "assets/catalog/8a27ebf7227b4ab4.png",
+      "sha256": "bae2a87de5b5382fd230561e4ca5620d2198e20bec6eff94dee7a9d6ac3c2fef"
+    },
+    "itb-280-1000/galeria-1.jpg": {
+      "original": "assets/catalog/2edf349923c16a45.jpg",
+      "sha256": "e7d2f9e6ac816c2423c7c7d17c270efbe862bb9f8814a1b5c8406d08f3c69978"
+    },
+    "itb-280-1000/galeria-2.jpg": {
+      "original": "assets/catalog/841ac57f0a5a4f5e.jpg",
+      "sha256": "16a6a0ddbf837bd6faddf57749de907b1c8db2d1e8b5513fa2ce86f42368e047"
+    },
+    "itb-280-1000/galeria-3.jpg": {
+      "original": "assets/catalog/0e24968d0ef94fc3.jpg",
+      "sha256": "5b707b053ae6eb9bf16aac3514a7f2beaae1881216914be3358b18e514ea9f0d"
+    },
+    "itb-280-1000/galeria-4.jpg": {
+      "original": "assets/catalog/a5511c0e5e98a242.jpg",
+      "sha256": "70814326aa6b15569f3a1bcd308b77f4bdf8df8b9d03ad3b1bf0a37aa10e4a3a"
+    },
+    "itb-280-1000/galeria-5.jpg": {
+      "original": "assets/catalog/f36969966f11e423.jpg",
+      "sha256": "497991862415ba8e69c646ef696b3efd425b49612b806be3978e5d7ef66a4f11"
+    },
+    "itb-280-1000/galeria-6.jpg": {
+      "original": "assets/catalog/d2d192b9fa3df4eb.jpg",
+      "sha256": "dc56afff1206bb1cc47d8151be03a7cec7c421ff37faac6eda0fcded77ff7f96"
+    },
+    "itb-420/principal.png": {
+      "original": "assets/catalog/8a27ebf7227b4ab4.png",
+      "sha256": "bae2a87de5b5382fd230561e4ca5620d2198e20bec6eff94dee7a9d6ac3c2fef"
+    },
+    "itbt-500/principal.jpg": {
+      "original": "assets/catalog/7dcb486631a2b65b.jpg",
+      "sha256": "cba234df92c5add3c2c4f89744e2d3ce6b5c97a0b5f74d99592253f20a81f0eb"
+    },
+    "itbt-500/galeria-1.png": {
+      "original": "assets/catalog/fa7aa40c9d8ccc6d.png",
+      "sha256": "146795d5be744101eba1d9a5bf60a3cf5747307b64a27961a24c63ab04ed3d74"
+    },
+    "itbt-500/galeria-2.png": {
+      "original": "assets/catalog/fdc37b5827a65cae.png",
+      "sha256": "5cc4e247ad296518067e54d0f47ed6d873f3b2c04b8a8341bcc3d3c4d4c0e9e3"
+    },
+    "itbt-500/galeria-3.png": {
+      "original": "assets/catalog/166028b034171fca.png",
+      "sha256": "8eab037f9a21b26d5d18acd7784016708052323f3bea3ea59b6a75fd43f928bf"
+    },
+    "itbt-560/principal.jpg": {
+      "original": "assets/catalog/7c850b85c9a326e0.jpg",
+      "sha256": "70a2b1bd887f57f34ab6e179af1a68827286646cdafa9f3826d5262f70d28abc"
+    },
+    "itbt-560/galeria-1.png": {
+      "original": "assets/catalog/166028b034171fca.png",
+      "sha256": "8eab037f9a21b26d5d18acd7784016708052323f3bea3ea59b6a75fd43f928bf"
+    },
+    "itbt-560/galeria-2.png": {
+      "original": "assets/catalog/fdc37b5827a65cae.png",
+      "sha256": "5cc4e247ad296518067e54d0f47ed6d873f3b2c04b8a8341bcc3d3c4d4c0e9e3"
+    },
+    "itbt-560/galeria-3.png": {
+      "original": "assets/catalog/fa7aa40c9d8ccc6d.png",
+      "sha256": "146795d5be744101eba1d9a5bf60a3cf5747307b64a27961a24c63ab04ed3d74"
+    },
+    "itbt-660/principal.jpg": {
+      "original": "assets/catalog/df46fac7ce8f00ad.jpg",
+      "sha256": "639c138947c4adb368353aafb5da42d084ff7b53cb6c3b642bb5ce2721b76f76"
+    },
+    "itbt-660/galeria-1.png": {
+      "original": "assets/catalog/166028b034171fca.png",
+      "sha256": "8eab037f9a21b26d5d18acd7784016708052323f3bea3ea59b6a75fd43f928bf"
+    },
+    "itbt-660/galeria-2.png": {
+      "original": "assets/catalog/fdc37b5827a65cae.png",
+      "sha256": "5cc4e247ad296518067e54d0f47ed6d873f3b2c04b8a8341bcc3d3c4d4c0e9e3"
+    },
+    "itbt-660/galeria-3.png": {
+      "original": "assets/catalog/fa7aa40c9d8ccc6d.png",
+      "sha256": "146795d5be744101eba1d9a5bf60a3cf5747307b64a27961a24c63ab04ed3d74"
+    },
+    "itmc-450/principal.png": {
+      "original": "assets/catalog/71e11bc7eb211e2a.png",
+      "sha256": "438afdbc3abfb222a0a8d240e3e613759ea288a41da491d2935193bae9539734"
+    },
+    "itmc-450/galeria-1.png": {
+      "original": "assets/catalog/b0234679140acf4f.png",
+      "sha256": "a3cb67dbff5d5fbcdd0aa94d9de227492fa8c9875e2fe4197d77ea77af698eac"
+    },
+    "itmc-450/galeria-2.png": {
+      "original": "assets/catalog/4866560f236fb8f0.png",
+      "sha256": "7bd974cc372d25172c8fcdda173084286eb645103f38ce342780f1873ac571b2"
+    },
+    "itmc-450/galeria-3.png": {
+      "original": "assets/catalog/fbc2200650956c94.png",
+      "sha256": "45d5a4518fab28a3d66fdd6ae27aa17748aeac58d7dcc648ed314b1ff53ee41b"
+    },
+    "itmc-450/galeria-4.png": {
+      "original": "assets/catalog/aac79cde8de1320d.png",
+      "sha256": "ce396788f336cd779ef22edb6433cc5295db6ad8b3eef732b9eab55111965310"
+    },
+    "itmc-450/galeria-5.png": {
+      "original": "assets/catalog/8c272b1d27670223.png",
+      "sha256": "126668f6eef0f2b91bd8b4cb71785854164a8eff9560e5abbb60d4ce3c8b8737"
+    },
+    "e-itbt-360/principal.png": {
+      "original": "assets/catalog/dda62d01e9f2fbd6.png",
+      "sha256": "a0155cc410572927515ebbeb8f0fa034fc39ade7662e6eda977f90239bcad58f"
+    },
+    "e-itbt-360/galeria-1.jpg": {
+      "original": "assets/catalog/b2198be4f70e1846.jpg",
+      "sha256": "3e9e4a9f2dadca760c70efcf70c2fd3db1588deeb8ffca48cb0572736edf7b4a"
+    },
+    "e-itbt-360/galeria-2.jpg": {
+      "original": "assets/catalog/dd69eda69255af05.jpg",
+      "sha256": "246b4d55a098f518b604f4130a08a1774ff39908f4a707ade71f15e398672ed2"
+    },
+    "e-itbt-360/galeria-3.jpg": {
+      "original": "assets/catalog/12b958eca1663e7d.jpg",
+      "sha256": "a217efb1abab0de4be7c379c5de09e5349634a3f829196e9fb09f0fdeacf21c4"
+    },
+    "e-itbt-360/galeria-4.jpg": {
+      "original": "assets/catalog/891e43de62c994df.jpg",
+      "sha256": "ac05d98ff87f33e120d97d571d61705d9e781f259e295ad54d14d97a28d0f34f"
+    },
+    "e-itbt-360/galeria-5.jpg": {
+      "original": "assets/catalog/f844ea620b356e58.jpg",
+      "sha256": "808ca6b599bcb34a469bd80a0e69c70c304262ce917aea57b35033459fa4d469"
+    },
+    "e-itbt-360/galeria-6.jpg": {
+      "original": "assets/catalog/54c22ddf95f86393.jpg",
+      "sha256": "bbf5d8db14fdc1e8ba32a334cf6f551e206bbe87a4a4ba9c2ccd262922c53506"
+    },
+    "e-itbt-360/galeria-7.jpg": {
+      "original": "assets/catalog/f2367acdfb5abd25.jpg",
+      "sha256": "0c4f7a6e7be2eb0f00c881e7a2a20834ccf39b9c6a2f04b44d44e8bd89ced7d6"
+    },
+    "e-itbt-360/galeria-8.jpg": {
+      "original": "assets/catalog/8f701187cb33fa5b.jpg",
+      "sha256": "ed397a00cd9feea8792748bf0df3a4b41933832d5ce5901c9691ab3e971ea2fc"
+    },
+    "e-itbt-360/galeria-9.jpg": {
+      "original": "assets/catalog/e923ef19757dc20f.jpg",
+      "sha256": "9f971b44c662444b262d3af10d8a0f1507f290268620aee37a2284649ac53fa4"
+    },
+    "e-itbt-360/galeria-10.jpg": {
+      "original": "assets/catalog/5b3fead7b26209d6.jpg",
+      "sha256": "5336b74ed33e46ce0eb2e03d202b66ea2a17834f7fba5964c0828fa4f30c3228"
+    },
+    "e-itbt-360/galeria-11.jpg": {
+      "original": "assets/catalog/43aeec317b72aba8.jpg",
+      "sha256": "660193ba62ec8003f1484d6f582d16dc39bdace48605cc15315334d1ab1dec76"
+    },
+    "e-itbt-400/principal.jpg": {
+      "original": "assets/catalog/9a94876ddff5790f.jpg",
+      "sha256": "3cb867607b3ceee294ea82acae05ecb3497c826fb82443ee1bd121125449bc2b"
+    },
+    "e-itbt-500/principal.jpg": {
+      "original": "assets/catalog/354f8488f41593b2.jpg",
+      "sha256": "1f9fba95a3d9223ddaceb6542e2dc154c9ef3a6b59a1e017325438533a49bcf7"
+    },
+    "e-itbt-600/principal.jpg": {
+      "original": "assets/catalog/944034b111942c42.jpg",
+      "sha256": "f1962f42fcf8a1e501f606c8ac2c8ff477fbbca1edb3c9015b6670ef8d5e4bb7"
+    },
+    "itx-exemplo/principal.svg": {
+      "original": "assets/itx-exemplo.svg",
+      "sha256": "6b3609761c3666b2df94d5dd6de464d6e2df8274902942d90382cdd013f45352"
+    }
+  }
+}

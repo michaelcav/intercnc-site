@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Linha ITX — produto de exemplo</title>
+  <desc id="desc">Apresentação provisória da linha ITX, sem imagem de equipamento.</desc>
+  <rect x="130" y="240" width="740" height="520" rx="24" fill="#123746" stroke="#8aadb8" stroke-width="2"/>
+  <path d="M175 295h100m-100 0v70m650 340H725m100 0v-70" fill="none" stroke="#ffbe00" stroke-width="5"/>
+  <text x="500" y="485" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="160" fill="#fff">ITX</text>
+  <path d="M400 535h200" stroke="#ffbe00" stroke-width="4"/>
+  <text x="500" y="595" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" letter-spacing="4" fill="#c4d8e2">PRODUTO DE EXEMPLO</text>
+  <text x="500" y="640" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#c4d8e2">Modelos e dados técnicos em breve</text>
+</svg>

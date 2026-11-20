@@ -1,6 +1,15 @@
 (() => {
   const main=document.querySelector('.home-page main');
   if(!main)return;
+  const heroCopy=main.querySelector('.hero-copy');
+  if(heroCopy){
+    const modelsCta=document.createElement('a');
+    modelsCta.className='showroom-cta hero-models-cta';
+    modelsCta.href='#modelos';
+    modelsCta.innerHTML='<span>Conhecer modelos</span><span class="showroom-cta-icon"><i data-lucide="arrow-down"></i></span>';
+    heroCopy.append(modelsCta);
+    window.lucide?.createIcons();
+  }
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   const trust=main.querySelector('.trust-strip'), about=main.querySelector('#sobre');
   if(trust&&about){
@@ -8,6 +17,8 @@
     about.before(stage);stage.append(trust,about);
   }
   const layers=[...main.children].filter(el=>el.matches('.hero,.machine-story,.category-scene,.about-stage,.contact'));
+  const footer=document.querySelector('.site-footer');
+  if(footer)layers.push(footer);
   const entries=layers.map((layer,index)=>{
     const anchor=document.createElement('div');anchor.className='home-layer-anchor';anchor.setAttribute('aria-hidden','true');
     layer.before(anchor);layer.dataset.homeLayer=String(index);
@@ -37,6 +48,7 @@
   function applyPreference(){
     tween?.kill();busy=false;window.homeScrolling=false;
     main.classList.toggle('home-layers',!reduced.matches);
+    document.body.classList.toggle('home-layer-footer',!reduced.matches);
     update();window.ScrollTrigger?.refresh();
   }
   function moveTo(top){

@@ -1,3 +1,61 @@
+// Show a synchronized copy in the hero; keep the original contact form in place.
+(() => {
+  const hero=document.querySelector('.lp-hero,.detail-hero');
+  const original=document.querySelector('main > .contact .contact-form');
+  if(!hero||!original)return;
+  let visual=hero.querySelector('.lp-hero-machine');
+  if(!visual){
+    const image=hero.querySelector(':scope > img');
+    if(!image)return;
+    visual=document.createElement('div');visual.className='product-hero-visual';
+    image.before(visual);visual.append(image);
+  }
+  const panel=document.createElement('div');
+  panel.className='hero-quote-panel';panel.id='hero-quotation';panel.hidden=true;
+  panel.setAttribute('role','region');panel.setAttribute('aria-label','Solicitar cotação');
+  const copy=original.cloneNode(true);
+  copy.querySelectorAll('[id]').forEach(element=>{element.id='hero-'+element.id;});
+  copy.querySelectorAll('label[for]').forEach(label=>{label.htmlFor='hero-'+label.htmlFor;});
+  panel.append(copy);visual.append(panel);
+  function sync(source,target){
+    [...source.elements].forEach(field=>{
+      if(!field.name)return;
+      const other=target.elements.namedItem(field.name);
+      if(!other)return;
+      if(field.type==='checkbox'||field.type==='radio')other.checked=field.checked;
+      else other.value=field.value;
+    });
+  }
+  ['input','change'].forEach(event=>{
+    original.addEventListener(event,()=>sync(original,copy));
+    copy.addEventListener(event,()=>sync(copy,original));
+  });
+  copy.addEventListener('submit',event=>{
+    event.preventDefault();sync(copy,original);original.requestSubmit();
+    const status=original.querySelector('.form-status');
+    if(status&&copy.querySelector('.form-status'))copy.querySelector('.form-status').replaceChildren(...[...status.childNodes].map(node=>node.cloneNode(true)));
+  });
+  const triggers=[...hero.querySelectorAll('a[href="#contato"]')];
+  let opener;
+  function setOpen(open){
+    panel.hidden=!open;visual.classList.toggle('has-hero-quote',open);
+    hero.classList.toggle('quotation-open',open);
+    triggers.forEach(link=>link.setAttribute('aria-expanded',String(open)));
+    if(open){
+      sync(original,copy);
+      if(!matchMedia('(prefers-reduced-motion: reduce)').matches)panel.animate([{opacity:0,transform:'translateY(16px)'},{opacity:1,transform:'translateY(0)'}],{duration:400,easing:'ease-out'});
+      copy.querySelector('input')?.focus({preventScroll:true});
+    }else opener?.focus({preventScroll:true});
+  }
+  triggers.forEach(link=>{
+    link.setAttribute('aria-controls',panel.id);link.setAttribute('aria-expanded','false');
+    link.addEventListener('click',event=>{
+      if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+      event.preventDefault();opener=link;setOpen(panel.hidden);
+    });
+  });
+  panel.addEventListener('keydown',event=>{if(event.key==='Escape'){event.preventDefault();setOpen(false);}});
+})();
 (() => {
   if(!document.body.classList.contains('product-premium'))return;
   const {product,features}=window.productLandingData;

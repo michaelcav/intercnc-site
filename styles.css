@@ -308,3 +308,122 @@ button.showroom-step:hover{border-color:#ffffff40}
 @media(max-width:1000px){.machine-dialog-panel{gap:22px;padding:15px}.machine-dialog .mega-sidebar{padding:24px 15px}.machine-dialog .mega-main{padding-right:6px}.machine-dialog .mega-heading h2{font-size:10px}}
 @media(max-width:760px){.machine-dialog{border-radius:22px}.machine-dialog-panel{padding:13px;gap:17px;min-height:0}.machine-dialog .mega-sidebar{border-radius:14px;padding:18px 13px 9px}.machine-dialog .mega-main{padding:0 3px 6px;border:0}.machine-dialog .mega-categories{gap:10px}.machine-dialog .mega-categories button{font-size:11px;padding:10px 12px}.machine-dialog .mega-categories button.active{border:0}.machine-dialog .mega-categories button .lucide{display:none}.machine-dialog .mega-heading h2{font-size:9px;letter-spacing:1px;max-width:230px}.machine-dialog .mega-close{width:37px;height:37px}.machine-dialog .mega-product{padding:17px 10px}.machine-dialog .mega-products{gap:12px}}
 @media(prefers-reduced-motion:reduce){.machine-dialog.is-closing{animation:none}.machine-dialog .mega-close,.machine-dialog .mega-close .lucide{transition:none}}
+
+/* Category selection and its dedicated product carousel. */
+.home-page .machine-story,.home-page .category-products{position:relative;width:100%;height:100vh;height:100svh;background:#0b1c25}
+.machine-story .showroom,.category-products .showroom{position:relative;height:100%;min-height:0}
+.machine-story .showroom-slide,.category-products .showroom-slide{opacity:0;visibility:hidden;transition:opacity .4s ease,visibility .4s}
+.machine-story .showroom-slide.is-active,.category-products .showroom-slide.is-active{opacity:1;visibility:visible}
+.machine-story .showroom-copy h2{font-size:clamp(32px,4.5vw,68px);letter-spacing:-2px}
+.showroom-context{flex:1;font-size:12px;color:#b8cdd7}
+.home-page.home-layer-footer footer[data-home-layer]{position:sticky;top:var(--layer-top,0px);z-index:var(--layer-order);box-shadow:0 -25px 65px #0005;min-height:100svh}
+@media(max-width:760px){.machine-story .showroom-bottom,.category-products .showroom-bottom{display:flex;height:76px;padding-bottom:0}.machine-story .showroom-machine{top:49%;height:34%}.category-products .showroom-machine{top:48%;height:28%}.category-products .showroom-specs{bottom:95px}.showroom-context{font-size:10px}.category-products .showroom-copy h3{font-size:16px}.category-products .showroom-copy p{font-size:10px}.machine-story .showroom-copy h2{font-size:36px}}
+@media(max-height:650px) and (min-width:761px){.machine-story .showroom-top,.category-products .showroom-top{top:95px}.machine-story .showroom-slide,.category-products .showroom-slide{padding-top:125px;padding-bottom:100px}.category-products .showroom-copy h2{font-size:40px}.category-products .showroom-copy h3{font-size:18px;margin-bottom:10px}.category-products .showroom-copy p{margin-bottom:10px}.machine-story .showroom-bottom,.category-products .showroom-bottom{height:65px}.category-products .showroom-specs{bottom:80px}}
+@media(prefers-reduced-motion:reduce){.machine-story .showroom-slide,.category-products .showroom-slide{transition:none}}
+
+/* Keep the footer in the same stacking context as the home chapters. */
+.home-page main.home-layers{display:contents}
+
+/* Product browsing is a separate screen, created only after a category is opened. */
+.category-product-page{position:fixed;inset:0;width:100vw;max-width:none;height:100vh;height:100dvh;max-height:none;margin:0;padding:0;border:0;background:#0b1c25;color:#fff;overflow:auto;overscroll-behavior:contain}
+.category-product-page::backdrop{background:#0b1c25}
+.category-product-page .category-products{width:100%;height:100%;min-height:600px}
+.category-product-page .showroom-top{pointer-events:auto;align-items:center;gap:20px}
+.category-product-page .showroom-edition{margin-left:auto}
+.category-products-back{border:1px solid var(--yellow);background:var(--yellow);color:#163a4b;padding:12px 16px;font:inherit;font-size:11px;cursor:pointer}
+.category-products-back:hover{background:var(--yellow);filter:brightness(.94)}
+.category-products .showroom-cta{background:var(--yellow);color:#163a4b;box-shadow:inset 0 0 0 1px var(--yellow)}
+.category-products .showroom-cta .showroom-cta-icon{border-left-color:#163a4b40}
+.category-products .showroom-cta .lucide{color:#163a4b}
+.category-products .showroom-cta:hover{background:var(--yellow);filter:brightness(.94)}
+.category-products .showroom-navigation button{color:var(--yellow);border-color:var(--yellow)}
+.category-products .showroom-navigation button .lucide{color:var(--yellow);stroke:var(--yellow)}
+.category-products .showroom-bottom .showroom-steps{display:none}
+.category-products .showroom-bottom{display:flex;justify-content:flex-end;align-items:center;height:72px;padding-bottom:0}
+.category-products-back{display:inline-flex;align-items:center;gap:9px}
+.category-products-back .lucide{width:18px;height:18px;stroke-width:2}
+.category-split-panel{position:fixed;inset:0;z-index:100;pointer-events:none;background:#0b1c25;will-change:transform}
+.category-split-panel>.showroom{position:absolute;inset:0;width:100vw;height:100dvh;min-height:0}
+.category-split-left{clip-path:inset(0 50% 0 0)}
+.category-split-right{clip-path:inset(0 0 0 50%)}
+.machine-story .showroom-bottom,.category-products .showroom-bottom{height:114px;display:flex;padding-bottom:0}
+.machine-story .showroom-steps,.category-products .showroom-steps{flex:1;display:flex;min-width:0}
+.machine-story .showroom-step,.category-products .showroom-step{cursor:pointer}
+.machine-story .showroom-step.active,.category-products .showroom-step.active{border-color:#ffffff70;background:#ffffff08}
+.category-products .showroom-specs{bottom:145px}
+@media(max-width:1000px){.machine-story .showroom-steps,.category-products .showroom-steps{overflow-x:auto;justify-content:flex-start}}
+@media(max-width:760px){.machine-story .showroom-bottom,.category-products .showroom-bottom{height:127px;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:77px 40px;padding-bottom:7px}.category-product-page .showroom-top{flex-wrap:wrap;top:90px;gap:10px}.category-product-page .showroom-edition{display:none}.category-products-back{margin-left:auto;font-size:10px;padding:9px 12px}.machine-story .showroom-machine{height:29%;top:46%}.category-products .showroom-specs{bottom:151px}.category-products .showroom-machine{height:26%;top:47%}.category-product-page .category-products{min-height:650px}}
+@media(prefers-reduced-motion:reduce){.category-split-panel{display:none}}
+.category-split-panel .showroom-slide{opacity:0;visibility:hidden}
+.category-split-panel .showroom-slide.is-active{opacity:1;visibility:visible}
+.category-split-panel .showroom-copy h2{font-size:clamp(32px,4.5vw,68px);letter-spacing:-2px}
+@media(max-width:760px){.category-split-panel .showroom-copy h2{font-size:36px}}
+
+@media(min-width:1001px){.category-lane{padding-left:20px;padding-right:20px}.category-lane-number{left:20px}.category-lane h3{font-size:clamp(18px,1.5vw,27px)}}
+@media(min-width:1001px) and (max-width:1350px){.showroom-steps{overflow-x:auto;justify-content:flex-start}.showroom-step{flex:0 0 150px!important}}
+
+/* Each home category is a full-height chapter in the existing section stack. */
+.category-chapter-bottom{position:absolute;left:6%;right:6%;bottom:0;height:82px;border-top:1px solid #bdd9e42e;display:flex;align-items:center;justify-content:space-between;color:#b8cdd7;font-size:10px;letter-spacing:1px;z-index:3}
+.category-chapter-bottom>a{position:absolute;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:18px;padding:16px 0;white-space:nowrap}
+.category-chapter-bottom .lucide{width:18px;height:18px;color:var(--yellow);animation:category-explore-arrow 1.6s ease-in-out infinite}
+@keyframes category-explore-arrow{0%,100%{transform:translateY(-3px)}50%{transform:translateY(5px)}}
+@media(prefers-reduced-motion:reduce){.category-chapter-bottom .lucide{animation:none}}
+.home-page .machine-story .showroom-slide{padding-bottom:110px}
+.category-mobile-controls{display:none}
+.hero .hero-models-cta{display:inline-flex;margin-top:24px;min-height:44px}
+.home-page .machine-story .showroom-machine>img{border-radius:20px}
+@media(max-width:760px){.hero .hero-models-cta{display:inline-flex;margin-top:24px;min-height:44px}}
+.showroom-count{display:none}
+.showroom-edition,
+.machine-story .showroom-category,
+.category-chapter-bottom>span,
+.showroom-step>span:first-child,
+.category-scene .category-scene-rail .category-lane-number{display:none}
+@media(max-width:760px){
+  .category-scene{height:100svh;min-height:600px;display:flex;flex-direction:column;padding:100px 0 70px}
+  .category-scene .category-scene-heading{position:relative;inset:auto;padding:0 6%;flex:none}
+  .category-scene .category-scene-heading h2{font-size:32px;margin:14px 0 10px}
+  .category-scene .category-scene-rail{height:auto;flex:1;min-height:0;gap:12px;padding:22px 6% 10px;scroll-padding-inline:6%;scrollbar-width:none}
+  .category-scene .category-lane,.category-scene .category-lane:hover,.category-scene .category-lane:focus-visible{flex:0 0 100%;padding:24px;justify-content:space-between;border:1px solid #ffffff36;border-radius:16px;background:#082330b3;scroll-snap-align:start}
+  .category-scene .category-lane-number{position:static;display:block;margin-bottom:18px}
+  .category-scene .category-lane h3{font-size:28px;margin-bottom:12px}
+  .category-scene .category-lane p{min-height:0;line-height:1.65}
+  .category-scene .category-lane-content{transform:none}
+  .category-scene .category-lane-line{margin-bottom:14px}
+  .category-scene .category-lane-cta{opacity:1;transform:none;margin-top:18px;min-height:44px}
+  .category-scene .category-scene-hint{display:none}
+  .category-mobile-controls{position:absolute;bottom:18px;left:6%;right:auto;display:flex;justify-content:flex-start;gap:20px;align-items:center;font-size:11px}
+  .category-mobile-controls>span{display:none}
+  .category-mobile-controls button{width:44px;height:40px;border:1px solid #ffffff50;background:transparent;color:var(--yellow);font-size:22px;border-radius:8px}
+  .category-product-page .category-products{height:100%;min-height:100svh}
+  .category-products .showroom{height:100dvh;min-height:680px}
+  .category-product-page .showroom-top{top:24px;left:6%;right:6%;gap:8px}
+  .category-products .showroom-slide{inset:80px 6% 135px;padding:0;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(110px,1fr) auto;gap:12px;align-items:stretch}
+  .category-products .showroom-copy{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;max-width:none;min-width:0}
+  .category-products .showroom-copy .showroom-category{grid-column:1/-1;font-size:8px}
+  .category-products .showroom-copy h2{font-size:34px;margin:2px 0;letter-spacing:-1px;grid-column:1}
+  .category-products .showroom-copy h3{font-size:14px;margin:0;letter-spacing:0;grid-column:1}
+  .category-products .showroom-copy p{font-size:10px;line-height:1.6;margin:2px 0 0;max-width:none;grid-column:1/-1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .category-products .showroom-copy .showroom-cta{grid-column:2;grid-row:2/4;align-self:center;margin:0;min-height:44px}
+  .category-products .showroom-cta>span:first-child{padding:10px;font-size:9px}
+  .category-products .showroom-cta-icon{width:30px}
+  .category-products .showroom-machine{position:relative;inset:auto;transform:none!important;width:100%;height:100%;min-height:0;align-self:stretch;margin:0;grid-row:2}
+  .category-products .showroom-machine>img{width:100%;height:88%;max-height:88%;margin-block:auto;object-fit:contain}
+  .category-products .showroom-machine{display:flex;align-items:center;justify-content:center}
+  .category-products .showroom-specs{position:static;grid-row:3;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0}
+  .category-products .showroom-specs>div{min-width:0;padding-left:10px}
+  .category-products .showroom-specs strong{font-size:20px;overflow-wrap:anywhere}
+  .category-products .showroom-specs span{font-size:9px;line-height:1.5;display:block;overflow-wrap:anywhere}
+  .category-products .showroom-watermark{display:none}
+  .category-products .showroom-bottom .showroom-steps{display:none}
+  .category-products .showroom-bottom{height:64px;display:flex;justify-content:flex-end;align-items:center;padding:0}
+  .category-products .showroom-navigation button{border-color:var(--yellow);color:var(--yellow)}
+  .category-products .showroom-navigation button .lucide{color:var(--yellow)}
+  .category-products .showroom-slide{bottom:80px}
+  .home-page .machine-story .showroom-slide{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:18px;padding:145px 6% 85px}
+  .home-page .machine-story .showroom-machine{position:relative;inset:auto;transform:none!important;width:100%;height:100%;min-height:0;align-self:stretch}
+  .home-page .machine-story .showroom-machine>img{height:88%;max-height:88%;object-fit:contain}
+  .home-page .machine-story .showroom-machine{display:flex;align-items:center;justify-content:center}
+  .product-premium .contact-form input::placeholder,.contact-form input::placeholder,.contact-form textarea::placeholder{font-size:12px;line-height:1.5}
+}
+@media(max-width:760px){.category-chapter-bottom{height:65px;font-size:9px}.category-chapter-bottom>a{left:0;transform:none}}

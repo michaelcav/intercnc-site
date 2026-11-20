@@ -103,5 +103,74 @@
 .lp-hero .lp-button .lucide,.lp-solution-link .lucide{transition:transform .25s ease}
 .lp-hero .lp-button:hover .lucide,.lp-solution-link:hover .lucide{transform:translate(3px,-3px)}
 .lp-resource-list>div{transition:background .25s,border-color .25s}
+.lp-gallery .lp-gallery-card-heading,.lp-gallery .lp-gallery-card>p,.lp-gallery .lp-gallery-count,.lp-gallery .lp-gallery-dots{display:none}
+.lp-gallery .lp-gallery-controls{justify-content:flex-start;gap:16px}
+.lp-gallery .lp-gallery-prev,.lp-gallery .lp-gallery-next{margin:0}
+.lp-gallery .lp-gallery-hint{margin-left:auto}
+.lp-gallery .lp-gallery-card .lp-gallery-stage>img{inset:0;width:100%;height:100%;max-width:none;object-fit:cover;transform:none;filter:none}
+@media(max-width:760px){
+  .product-premium .lp-gallery{padding:28px 0 22px;min-height:0;height:auto}
+  .lp-gallery .lp-gallery-heading{padding-bottom:18px}
+  .lp-gallery .lp-gallery-heading h2{font-size:26px;margin-top:12px}
+  .lp-gallery .lp-gallery-card{height:clamp(230px,38svh,320px)}
+  .lp-gallery .lp-gallery-controls{margin-top:16px;min-height:44px}
+}
 @media(max-width:760px){.lp-gallery-prev,.lp-gallery-next,.lp-gallery-expand,.lp-image-dialog>button{min-width:44px;min-height:44px}.product-premium .contact .field input,.product-premium .contact .field select,.contact-form textarea{font-size:16px}.lp-hero-machine>img,.lp-image-expand>img{filter:none}}
 @media(prefers-reduced-motion:reduce){.product-premium *, .product-premium *:before,.product-premium *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Hero quotation uses the existing form and the contact section's gradient. */
+.lp-hero,.model-itmc-800 .lp-hero,.detail-hero{background:radial-gradient(ellipse at 10% 60%,#174659,#0b2635 67%)}
+.detail-hero{color:#fff}
+.detail-hero h1{color:#fff}
+.detail-hero h2{color:var(--yellow)}
+.detail-hero p{color:#aec7d3}
+.hero-quote-panel[hidden],.hero-quote-resume[hidden]{display:none!important}
+.has-hero-quote>img,.has-hero-quote>.lp-machine-floor{display:none}
+.hero-quote-panel{position:relative;width:100%;color:#183c4f}
+.hero-quote-panel .contact-form{width:100%;margin:0;padding:24px;background:#f8faf9;border:1px solid #ffffff60;border-radius:22px;box-shadow:0 22px 70px #0002;color:#183c4f;gap:14px 16px}
+.hero-quote-panel .field label{color:#315b6d;font-size:10px}
+.hero-quote-panel .field input,.hero-quote-panel .field select{background:#fff;color:#183c4f;border:1px solid #cedcdf;padding:10px;font-size:12px;min-width:0;width:100%}
+.hero-quote-panel .form-consent{color:#526e7c;font-size:9px;line-height:1.6}
+.hero-quote-panel .form-status{color:#315b6d;font-size:11px}
+.hero-quote-panel .btn{justify-content:center;font-size:10px}
+.hero-quote-panel .lp-quote-form-heading h3{font-size:26px;margin:10px 0}
+.hero-quote-panel .lp-quote-form-heading p{font-size:10px;color:#526e7c;margin-bottom:0}
+.hero-quote-panel .lp-quote-form-foot{font-size:8px}
+.lp-hero.quotation-open{min-height:900px}
+.lp-hero.quotation-open .lp-hero-machine{top:140px;bottom:90px;right:5%;width:46%;height:auto;overflow:auto;z-index:5;scrollbar-width:thin;padding:0 8px 12px}
+.product-hero-visual{min-width:0}
+@media(max-width:1000px) and (min-width:761px){.lp-hero.quotation-open .lp-hero-machine{right:3%;width:49%}.hero-quote-panel .contact-form{padding:20px 16px}}
+@media(max-width:760px){.lp-hero.quotation-open{height:auto;min-height:100svh;padding-bottom:45px}.lp-hero.quotation-open .lp-hero-machine{position:relative;inset:auto;width:100%;height:auto;overflow:visible;margin:25px 0 0;padding:0}.hero-quote-panel .contact-form{padding:22px 18px;gap:16px 12px}.hero-quote-panel .field input,.hero-quote-panel .field select{font-size:16px}.hero-quote-panel .field{min-width:0}.hero-quote-panel .form-consent{font-size:10px}.hero-quote-panel .btn{font-size:11px;white-space:normal}.detail-hero.quotation-open{gap:30px}}
+.detail-hero .eyebrow{color:#aec7d3}
+.detail-hero .text-link{border-color:#ffffff70}
+
+/* Compact specifications with room for readable labels on narrow screens. */
+.lp-hero-copy .lp-hero-figures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;width:100%;max-width:520px;margin:24px 0 28px}
+.lp-hero-copy .lp-hero-figures>div{min-width:0;padding-left:14px}
+.lp-hero-copy .lp-hero-figures strong{font-size:clamp(21px,1.9vw,27px);font-weight:600;line-height:1.3;letter-spacing:-.5px;margin-bottom:7px;overflow-wrap:anywhere}
+.lp-hero-copy .lp-hero-figures span{font-size:11px;line-height:1.6;color:#c4d8e2;overflow-wrap:anywhere}
+.detail-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.detail-stats>div{min-width:0;padding:0 12px}
+.detail-stats strong{font-size:clamp(22px,2.2vw,30px);line-height:1.3;overflow-wrap:anywhere}
+.detail-stats small{display:block;font-size:11px;line-height:1.6;margin-top:8px;overflow-wrap:anywhere}
+.lp-spec-highlights strong{font-size:clamp(24px,2.5vw,34px);line-height:1.3;overflow-wrap:anywhere}
+.lp-spec-highlights>div{min-width:0}
+@media(max-width:760px){
+  .lp-hero-copy .lp-hero-figures{gap:12px;max-width:none;margin:22px 0 26px}
+  .lp-hero-copy .lp-hero-figures>div{padding-left:10px}
+  .lp-hero-copy .lp-hero-figures strong{font-size:clamp(18px,5vw,23px);letter-spacing:-.3px}
+  .lp-hero-copy .lp-hero-figures span{font-size:10px;line-height:1.65}
+  .detail-stats{gap:10px;padding:26px 6%}
+  .detail-stats>div{padding:0 8px}
+  .detail-stats strong{font-size:clamp(18px,5vw,23px);letter-spacing:-.3px}
+  .detail-stats small{font-size:10px;line-height:1.65}
+  .detail-hero>div,.lp-hero-copy,.spec-layout>div{min-width:0}
+  .detail-hero h1{font-size:clamp(34px,10vw,50px);overflow-wrap:anywhere}
+  .lp-hero h1{font-size:clamp(42px,12vw,70px);overflow-wrap:anywhere}
+  .spec-table{table-layout:fixed}
+  .spec-table th,.spec-table td{overflow-wrap:anywhere}
+  .lp-spec-highlights strong{font-size:clamp(19px,5.2vw,25px)}
+  .hero-quote-panel .contact-form{min-width:0}
+  .hero-quote-panel .form-consent{min-width:0;overflow-wrap:anywhere}
+}
+@media(max-width:359px){.hero-quote-panel .contact-form{grid-template-columns:minmax(0,1fr)}.lp-hero-copy .lp-hero-figures{gap:8px}.lp-hero-copy .lp-hero-figures>div{padding-left:8px}}

@@ -1,0 +1,30 @@
+{
+  "mode": "built-in image_gen",
+  "images": [
+    {
+      "id": "itmc-650",
+      "src": "a6630b763702f2f8.png",
+      "prompt": "Use case: compositing. Edit target: original itmc-650 product photo. Create one high-definition square principal product photograph matching the existing ITMC family aesthetic: pristine contemporary CNC factory hall, light gray concrete floor, soft daylight and blurred steel architecture. Replace ONLY the graphic hexagonal background, improve clean lighting and clarity. Preserve source machine extremely faithfully: exact proportions, camera angle, geometry, panels, doors, windows and grid counts, controls, cables, labels, original colors and physically attached branding. Model text must remain exactly \"ITMC-650\". Do not redesign or invent mechanical details. Whole machine including base, top and attachments fully within image with comfortable margins, centered, realistic grounded contact shadow. Photorealistic, crisp focus, natural materials. No people, no detached text or graphics, no watermark. Prefer 2048x2048 output. Fidelity to source takes priority."
+    },
+    {
+      "id": "itmc-1100",
+      "src": "fcf186bfde4a4a25.png",
+      "prompt": "Use case: compositing. Edit target: original itmc-1100 product photo. Create one high-definition square principal product photograph matching the existing ITMC family aesthetic: pristine contemporary CNC factory hall, light gray concrete floor, soft daylight and blurred steel architecture. Replace ONLY the graphic hexagonal background, improve clean lighting and clarity. Preserve source machine extremely faithfully: exact proportions, camera angle, geometry, panels, doors, windows and grid counts, controls, cables, labels, original colors and physically attached branding. Model text must remain exactly \"ITMC-1100\". Do not redesign or invent mechanical details. Whole machine including base, top and attachments fully within image with comfortable margins, centered, realistic grounded contact shadow. Photorealistic, crisp focus, natural materials. No people, no detached text or graphics, no watermark. Prefer 2048x2048 output. Fidelity to source takes priority."
+    },
+    {
+      "id": "itmc-1300",
+      "src": "7b895bc4d84302ac.png",
+      "prompt": "Use case: compositing. Edit target: original itmc-1300 product photo. Create one high-definition square principal product photograph matching the existing ITMC family aesthetic: pristine contemporary CNC factory hall, light gray concrete floor, soft daylight and blurred steel architecture. Replace ONLY the graphic hexagonal background, improve clean lighting and clarity. Preserve source machine extremely faithfully: exact proportions, camera angle, geometry, panels, doors, windows and grid counts, controls, cables, labels, original colors and physically attached branding. Model text must remain exactly \"ITMC-1300\". Do not redesign or invent mechanical details. Whole machine including base, top and attachments fully within image with comfortable margins, centered, realistic grounded contact shadow. Photorealistic, crisp focus, natural materials. No people, no detached text or graphics, no watermark. Prefer 2048x2048 output. Fidelity to source takes priority."
+    },
+    {
+      "id": "itmc-1500",
+      "src": "447ef3f66486e28b.png",
+      "prompt": "Use case: compositing. Edit target: original itmc-1500 product photo. Create one high-definition square principal product photograph matching the existing ITMC family aesthetic: pristine contemporary CNC factory hall, light gray concrete floor, soft daylight and blurred steel architecture. Replace ONLY the graphic hexagonal background, improve clean lighting and clarity. Preserve source machine extremely faithfully: exact proportions, camera angle, geometry, panels, doors, windows and grid counts, controls, cables, labels, original colors and physically attached branding. Model text must remain exactly \"ITMC-1500\". Do not redesign or invent mechanical details. Whole machine including base, top and attachments fully within image with comfortable margins, centered, realistic grounded contact shadow. Photorealistic, crisp focus, natural materials. No people, no detached text or graphics, no watermark. Prefer 2048x2048 output. Fidelity to source takes priority."
+    },
+    {
+      "id": "itmc-450",
+      "src": "71e11bc7eb211e2a.png",
+      "prompt": "Use case: compositing. Edit target: original itmc-450 product photo. Create one high-definition square principal product photograph matching the existing ITMC family aesthetic: pristine contemporary CNC factory hall, light gray concrete floor, soft daylight and blurred steel architecture. Replace ONLY the graphic hexagonal background, improve clean lighting and clarity. Preserve source machine extremely faithfully: exact proportions, camera angle, geometry, panels, doors, windows and grid counts, controls, cables, labels, original colors and physically attached branding. Model text must remain exactly \"ITMC-450\". Do not redesign or invent mechanical details. Whole machine including base, top and attachments fully within image with comfortable margins, centered, realistic grounded contact shadow. Photorealistic, crisp focus, natural materials. No people, no detached text or graphics, no watermark. Prefer 2048x2048 output. Fidelity to source takes priority."
+    }
+  ]
+}

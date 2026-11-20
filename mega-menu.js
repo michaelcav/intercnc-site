@@ -19,7 +19,7 @@
   document.body.append(backdrop);
 
   let closeTimer;
-  let active = 'centro';
+  let active = categories[0][0];
   const desktop = matchMedia('(min-width:1001px) and (hover:hover)');
   function render(category) {
     active = category;
@@ -64,5 +64,5 @@
   document.addEventListener('keydown', event => { if (event.key === 'Escape' && !panel.hidden) close(true); });
   document.addEventListener('click', event => { if (!siteHeader.contains(event.target)) close(); });
   addEventListener('resize', () => close());
-  render('centro');
+  render(categories[0][0]);
 })();
