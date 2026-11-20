@@ -1,9 +1,10 @@
 (() => {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const connection=navigator.connection;
   const videos = [...document.querySelectorAll('video')];
   const visible = new WeakSet();
   const update = video => {
-    if (document.hidden || reduced.matches || !visible.has(video)) {
+    if (document.hidden || reduced.matches || connection?.saveData || !visible.has(video)) {
       video.pause();
       return;
     }
