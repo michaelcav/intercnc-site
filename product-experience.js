@@ -78,7 +78,18 @@
     });
   });
   const imageDialog=document.querySelector('.lp-image-dialog');
-  document.querySelectorAll('.lp-image-expand,.lp-gallery-expand').forEach(button=>button.addEventListener('click',()=>imageDialog.showModal()));
+  document.addEventListener('click',event=>{
+    const button=event.target.closest('.lp-image-expand,.lp-gallery-expand');
+    if(!button)return;
+    const source=button.closest('.lp-gallery-card')?.querySelector('img')||button.querySelector('img');
+    if(source){
+      const image=imageDialog.querySelector('img');
+      image.src=source.src;
+      image.srcset=source.srcset;
+      image.alt=source.alt;
+    }
+    imageDialog.showModal();
+  });
   imageDialog.querySelector('button').addEventListener('click',()=>imageDialog.close());
   imageDialog.addEventListener('click',event=>{if(event.target===imageDialog)imageDialog.close();});
   document.querySelector('.lp-export').addEventListener('click',()=>{
@@ -93,27 +104,62 @@
   const track=document.querySelector('.lp-gallery-track');
   const cards=[...track.querySelectorAll('.lp-gallery-card')];
   const dots=[...document.querySelectorAll('[data-gallery-to]')];
-  let galleryIndex=0,drag=null;
+  const cloneCard=card=>{
+    const clone=card.cloneNode(true);
+    clone.dataset.galleryClone='true';
+    clone.setAttribute('aria-hidden','true');
+    clone.querySelector('button').tabIndex=-1;
+    return clone;
+  };
+  track.prepend(...cards.slice(-2).map(cloneCard));
+  track.append(...cards.slice(0,2).map(cloneCard));
+  const slides=[...track.children];
+  const first=2;
+  let galleryIndex=0, physicalIndex=first, drag=null, scrollTimer;
+  function centerCard(index,behavior='instant'){
+    const card=slides[index];
+    track.scrollTo({left:card.offsetLeft-(track.clientWidth-card.offsetWidth)/2,behavior});
+  }
   function updateGallery(){
     const center=track.scrollLeft+track.clientWidth/2;
-    galleryIndex=cards.reduce((best,card,i)=>Math.abs(card.offsetLeft+card.offsetWidth/2-center)<Math.abs(cards[best].offsetLeft+cards[best].offsetWidth/2-center)?i:best,0);
+    physicalIndex=slides.reduce((best,card,i)=>Math.abs(card.offsetLeft+card.offsetWidth/2-center)<Math.abs(slides[best].offsetLeft+slides[best].offsetWidth/2-center)?i:best,0);
+    galleryIndex=Number(slides[physicalIndex].dataset.gallerySlide);
     dots.forEach((dot,i)=>{dot.classList.toggle('active',i===galleryIndex);dot.setAttribute('aria-current',String(i===galleryIndex));});
     document.querySelector('.lp-gallery-count').textContent=`0${galleryIndex+1} / 03`;
   }
-  function galleryTo(index){
-    const card=cards[(index+cards.length)%cards.length];
-    track.scrollTo({left:card.offsetLeft-(track.clientWidth-card.offsetWidth)/2,behavior:reduced.matches?'instant':'smooth'});
+  function settleGallery(){
+    if(drag)return;
+    updateGallery();
+    if(physicalIndex<first||physicalIndex>=first+cards.length){
+      physicalIndex=first+galleryIndex;
+      centerCard(physicalIndex);
+    }
   }
-  document.querySelector('.lp-gallery-prev').addEventListener('click',()=>galleryTo(galleryIndex-1));
-  document.querySelector('.lp-gallery-next').addEventListener('click',()=>galleryTo(galleryIndex+1));
-  dots.forEach(dot=>dot.addEventListener('click',()=>galleryTo(Number(dot.dataset.galleryTo))));
-  track.addEventListener('scroll',updateGallery,{passive:true});
-  track.addEventListener('keydown',event=>{if(['ArrowLeft','ArrowRight'].includes(event.key)){event.preventDefault();galleryTo(galleryIndex+(event.key==='ArrowRight'?1:-1));}});
+  function galleryStep(direction){
+    settleGallery();
+    centerCard(physicalIndex+direction,reduced.matches?'instant':'smooth');
+  }
+  document.querySelector('.lp-gallery-prev').addEventListener('click',()=>galleryStep(-1));
+  document.querySelector('.lp-gallery-next').addEventListener('click',()=>galleryStep(1));
+  dots.forEach(dot=>dot.addEventListener('click',()=>centerCard(first+Number(dot.dataset.galleryTo),reduced.matches?'instant':'smooth')));
+  track.addEventListener('scroll',()=>{
+    updateGallery();
+    clearTimeout(scrollTimer);
+    scrollTimer=setTimeout(settleGallery,160);
+  },{passive:true});
+  track.addEventListener('keydown',event=>{if(['ArrowLeft','ArrowRight'].includes(event.key)){event.preventDefault();galleryStep(event.key==='ArrowRight'?1:-1);}});
   track.addEventListener('pointerdown',event=>{if(event.pointerType!=='mouse'||event.target.closest('button'))return;drag={x:event.clientX,left:track.scrollLeft};track.setPointerCapture(event.pointerId);track.classList.add('is-dragging');});
   track.addEventListener('pointermove',event=>{if(drag)track.scrollLeft=drag.left-(event.clientX-drag.x);});
-  const stopDrag=()=>{drag=null;track.classList.remove('is-dragging');};
+  const stopDrag=()=>{drag=null;track.classList.remove('is-dragging');clearTimeout(scrollTimer);scrollTimer=setTimeout(settleGallery,160);};
   track.addEventListener('pointerup',stopDrag);track.addEventListener('pointercancel',stopDrag);
-  addEventListener('resize',updateGallery);updateGallery();
+  addEventListener('resize',()=>centerCard(first+galleryIndex));
+  centerCard(first+(matchMedia("(min-width: 761px)").matches?1:0));updateGallery();
+  const gallerySection=track.closest('.lp-gallery');
+  let galleryVisible=false;
+  new IntersectionObserver(([entry])=>{galleryVisible=entry.isIntersecting;},{threshold:.25}).observe(track);
+  setInterval(()=>{
+    if(galleryVisible&&!document.hidden&&!reduced.matches&&!drag&&!gallerySection.matches(':hover,:focus-within')&&!imageDialog.open)galleryStep(1);
+  },5000);
   if(window.gsap&&!reduced.matches){
     gsap.from('.lp-hero-copy>*',{opacity:0,y:30,stagger:.1,duration:.8,ease:'power3.out'});
     gsap.from('.lp-hero-machine',{opacity:0,x:70,duration:1.2,ease:'power3.out'});
