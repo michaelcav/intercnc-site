@@ -2,8 +2,8 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 
 const catalog = JSON.parse(fs.readFileSync(new URL('../data/catalog.json', import.meta.url)));
-assert.equal(catalog.products.length, 19);
-assert.equal(new Set(catalog.products.map(p => p.id)).size, 19);
+assert.equal(catalog.products.length, 33);
+assert.equal(new Set(catalog.products.map(p => p.id)).size, catalog.products.length);
 for (const product of catalog.products) {
   assert.ok(product.specs.length > 0, product.id);
   assert.ok(fs.existsSync(new URL(`../produto-${product.id}.html`, import.meta.url)));
@@ -97,7 +97,7 @@ try {
     await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
   }
   assert.deepEqual(errors,[]);
-  console.log('PASS: 19 pages, all specifications and image files, 4 product lines, deferred home rendering, quote selection and mobile width.');
+  console.log('PASS: 33 pages, all specifications and image files, 4 product lines, deferred home rendering, quote selection and mobile width.');
 } finally {
   await send('Page.close').catch(()=>{});
   socket.close();
