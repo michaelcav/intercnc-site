@@ -35,11 +35,16 @@
   let tween, busy=false, consumed=false, lastWheel=0, pending=false;
   function update(){
     pending=false;
+    let entrance=1;
     entries.forEach((entry,i)=>{
       entry.layer.style.setProperty('--layer-top',`${Math.min(0,innerHeight-entry.layer.offsetHeight)}px`);
       const next=entries[i+1];
       const cover=next?Math.max(0,Math.min(1,(scrollY+innerHeight-next.anchor.offsetTop)/innerHeight)):0;
       entry.layer.style.setProperty('--layer-cover',cover);
+      if(entry.layer.classList.contains('machine-story')){
+        entry.layer.style.setProperty('--machine-visibility',Math.min(entrance,1-cover));
+      }
+      entrance=cover;
     });
   }
   function requestUpdate(){if(!pending){pending=true;requestAnimationFrame(update);}}

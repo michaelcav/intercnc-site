@@ -4659,6 +4659,825 @@ const products = [
                       ]
                   ],
         "source":  "https://vendas.intercnc.com.br/"
-    }
+    },
+{
+    "id":  "itv",
+    "name":  "ITV",
+    "model":  "ITV",
+    "category":  "Torno CNC vertical",
+    "filter":  "itv",
+    "image":  "catalog/portal-vendas/1439.webp",
+    "gallery":  [
+                    "catalog/portal-vendas/1439.webp"
+                ],
+    "tag":  "LINHA ITV",
+    "headline":  "Torno CNC vertical",
+    "description":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITV.",
+    "descriptionFull":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITV.",
+    "features":  [
+
+                 ],
+    "specs":  [
+                  [
+                      "Modelo",
+                      "ITV"
+                  ],
+                  [
+                      "Categoria",
+                      "Torno CNC vertical"
+                  ]
+              ],
+    "stats":  [
+                  [
+                      "ITV",
+                      "Modelo"
+                  ],
+                  [
+                      "Torno CNC vertical",
+                      "Categoria"
+                  ]
+              ],
+    "source":  "https://vendas.intercnc.com.br/"
+},
+{
+    "id":  "retifica-plana-itr-250",
+    "name":  "Retifica plana ITR 250",
+    "model":  "Retifica plana ITR 250",
+    "category":  "Retífica",
+    "filter":  "itr",
+    "image":  "catalog/portal-vendas/1447.webp",
+    "gallery":  [
+                    "catalog/portal-vendas/1447.webp"
+                ],
+    "tag":  "LINHA ITR",
+    "headline":  "Retífica",
+    "description":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo Retifica plana ITR 250.",
+    "descriptionFull":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo Retifica plana ITR 250.",
+    "features":  [
+
+                 ],
+    "specs":  [
+                  [
+                      "Modelo",
+                      "Retifica plana ITR 250"
+                  ],
+                  [
+                      "Categoria",
+                      "Retífica"
+                  ]
+              ],
+    "stats":  [
+                  [
+                      "Retifica plana ITR 250",
+                      "Modelo"
+                  ],
+                  [
+                      "Retífica",
+                      "Categoria"
+                  ]
+              ],
+    "source":  "https://vendas.intercnc.com.br/"
+},
+{
+    "id":  "itc-410",
+    "name":  "ITC-410",
+    "model":  "ITC-410",
+    "category":  "Torno convencional",
+    "filter":  "itc",
+    "image":  "catalog/portal-vendas/1481.webp",
+    "gallery":  [
+                    "catalog/portal-vendas/1481.webp"
+                ],
+    "tag":  "LINHA ITC",
+    "headline":  "Torno convencional",
+    "description":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITC-410.",
+    "descriptionFull":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITC-410.",
+    "features":  [
+
+                 ],
+    "specs":  [
+                  [
+                      "Modelo",
+                      "ITC-410"
+                  ],
+                  [
+                      "Categoria",
+                      "Torno convencional"
+                  ]
+              ],
+    "stats":  [
+                  [
+                      "ITC-410",
+                      "Modelo"
+                  ],
+                  [
+                      "Torno convencional",
+                      "Categoria"
+                  ]
+              ],
+    "source":  "https://vendas.intercnc.com.br/"
+},
+{
+    "id":  "itv-800",
+    "name":  "ITV-800",
+    "model":  "ITV-800",
+    "category":  "Torno CNC vertical",
+    "filter":  "itv",
+    "image":  "catalog/portal-vendas/149.webp",
+    "gallery":  [
+                    "catalog/portal-vendas/149.webp"
+                ],
+    "tag":  "LINHA ITV",
+    "headline":  "Torno CNC vertical",
+    "description":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITV-800.",
+    "descriptionFull":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITV-800.",
+    "features":  [
+
+                 ],
+    "specs":  [
+                  [
+                      "Modelo",
+                      "ITV-800"
+                  ],
+                  [
+                      "Categoria",
+                      "Torno CNC vertical"
+                  ]
+              ],
+    "stats":  [
+                  [
+                      "ITV-800",
+                      "Modelo"
+                  ],
+                  [
+                      "Torno CNC vertical",
+                      "Categoria"
+                  ]
+              ],
+    "source":  "https://vendas.intercnc.com.br/"
+},
+{
+    "id":  "cobot",
+    "name":  "Cobot",
+    "model":  "Cobot",
+    "category":  "Automação / Cobot",
+    "filter":  "cobot",
+    "image":  "catalog/automacoes.png",
+    "gallery":  [
+                    "catalog/automacoes.png"
+                ],
+    "tag":  "AUTOMAÇÃO",
+    "headline":  "Automação / Cobot",
+    "description":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo Cobot.",
+    "descriptionFull":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo Cobot.",
+    "features":  [
+
+                 ],
+    "specs":  [
+                  [
+                      "Modelo",
+                      "Cobot"
+                  ],
+                  [
+                      "Categoria",
+                      "Automação / Cobot"
+                  ]
+              ],
+    "stats":  [
+                  [
+                      "Cobot",
+                      "Modelo"
+                  ],
+                  [
+                      "Automação / Cobot",
+                      "Categoria"
+                  ]
+              ],
+    "source":  "https://vendas.intercnc.com.br/"
+},
+{
+    "id":  "itf-2242-ii",
+    "name":  "ITF-2242-II",
+    "model":  "ITF-2242-II",
+    "category":  "Fresadora convencional",
+    "filter":  "itf",
+    "image":  "catalog/portal-vendas/203.webp",
+    "gallery":  [
+                    "catalog/portal-vendas/203.webp"
+                ],
+    "tag":  "LINHA ITF",
+    "headline":  "Fresadora convencional",
+    "description":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITF-2242-II.",
+    "descriptionFull":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITF-2242-II.",
+    "features":  [
+
+                 ],
+    "specs":  [
+                  [
+                      "Modelo",
+                      "ITF-2242-II"
+                  ],
+                  [
+                      "Categoria",
+                      "Fresadora convencional"
+                  ]
+              ],
+    "stats":  [
+                  [
+                      "ITF-2242-II",
+                      "Modelo"
+                  ],
+                  [
+                      "Fresadora convencional",
+                      "Categoria"
+                  ]
+              ],
+    "source":  "https://vendas.intercnc.com.br/"
+},
+{
+    "id":  "portal-cnc-itmp-2016",
+    "name":  "Portal CNC ITMP-2016",
+    "model":  "Portal CNC ITMP-2016",
+    "category":  "Portal CNC",
+    "filter":  "itmp",
+    "image":  "catalog/portal-vendas/2033.webp",
+    "gallery":  [
+                    "catalog/portal-vendas/2033.webp"
+                ],
+    "tag":  "LINHA ITMP",
+    "headline":  "Portal CNC",
+    "description":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo Portal CNC ITMP-2016.",
+    "descriptionFull":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo Portal CNC ITMP-2016.",
+    "features":  [
+
+                 ],
+    "specs":  [
+                  [
+                      "Modelo",
+                      "Portal CNC ITMP-2016"
+                  ],
+                  [
+                      "Categoria",
+                      "Portal CNC"
+                  ]
+              ],
+    "stats":  [
+                  [
+                      "Portal CNC ITMP-2016",
+                      "Modelo"
+                  ],
+                  [
+                      "Portal CNC",
+                      "Categoria"
+                  ]
+              ],
+    "source":  "https://vendas.intercnc.com.br/"
+},
+{
+    "id":  "au",
+    "name":  "AU",
+    "model":  "AU",
+    "category":  "Equipamentos",
+    "filter":  "au",
+    "image":  "catalog/outros-equipamentos.png",
+    "gallery":  [
+                    "catalog/outros-equipamentos.png"
+                ],
+    "tag":  "OUTROS EQUIPAMENTOS",
+    "headline":  "Equipamentos",
+    "description":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo AU.",
+    "descriptionFull":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo AU.",
+    "features":  [
+
+                 ],
+    "specs":  [
+                  [
+                      "Modelo",
+                      "AU"
+                  ],
+                  [
+                      "Categoria",
+                      "Equipamentos"
+                  ]
+              ],
+    "stats":  [
+                  [
+                      "AU",
+                      "Modelo"
+                  ],
+                  [
+                      "Equipamentos",
+                      "Categoria"
+                  ]
+              ],
+    "source":  "https://vendas.intercnc.com.br/"
+},
+{
+    "id":  "itc-560",
+    "name":  "ITC-560",
+    "model":  "ITC-560",
+    "category":  "Torno convencional",
+    "filter":  "itc",
+    "image":  "catalog/portal-vendas/229.webp",
+    "gallery":  [
+                    "catalog/portal-vendas/229.webp"
+                ],
+    "tag":  "LINHA ITC",
+    "headline":  "Torno convencional",
+    "description":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITC-560.",
+    "descriptionFull":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITC-560.",
+    "features":  [
+
+                 ],
+    "specs":  [
+                  [
+                      "Modelo",
+                      "ITC-560"
+                  ],
+                  [
+                      "Categoria",
+                      "Torno convencional"
+                  ]
+              ],
+    "stats":  [
+                  [
+                      "ITC-560",
+                      "Modelo"
+                  ],
+                  [
+                      "Torno convencional",
+                      "Categoria"
+                  ]
+              ],
+    "source":  "https://vendas.intercnc.com.br/"
+},
+{
+    "id":  "itc-800",
+    "name":  "ITC-800",
+    "model":  "ITC-800",
+    "category":  "Torno convencional",
+    "filter":  "itc",
+    "image":  "catalog/portal-vendas/243.webp",
+    "gallery":  [
+                    "catalog/portal-vendas/243.webp"
+                ],
+    "tag":  "LINHA ITC",
+    "headline":  "Torno convencional",
+    "description":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITC-800.",
+    "descriptionFull":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITC-800.",
+    "features":  [
+
+                 ],
+    "specs":  [
+                  [
+                      "Modelo",
+                      "ITC-800"
+                  ],
+                  [
+                      "Categoria",
+                      "Torno convencional"
+                  ]
+              ],
+    "stats":  [
+                  [
+                      "ITC-800",
+                      "Modelo"
+                  ],
+                  [
+                      "Torno convencional",
+                      "Categoria"
+                  ]
+              ],
+    "source":  "https://vendas.intercnc.com.br/"
+},
+{
+    "id":  "itc1000",
+    "name":  "ITC1000",
+    "model":  "ITC1000",
+    "category":  "Torno convencional",
+    "filter":  "itc",
+    "image":  "catalog/portal-vendas/247.webp",
+    "gallery":  [
+                    "catalog/portal-vendas/247.webp"
+                ],
+    "tag":  "LINHA ITC",
+    "headline":  "Torno convencional",
+    "description":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITC1000.",
+    "descriptionFull":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITC1000.",
+    "features":  [
+
+                 ],
+    "specs":  [
+                  [
+                      "Modelo",
+                      "ITC1000"
+                  ],
+                  [
+                      "Categoria",
+                      "Torno convencional"
+                  ]
+              ],
+    "stats":  [
+                  [
+                      "ITC1000",
+                      "Modelo"
+                  ],
+                  [
+                      "Torno convencional",
+                      "Categoria"
+                  ]
+              ],
+    "source":  "https://vendas.intercnc.com.br/"
+},
+{
+    "id":  "itc-360",
+    "name":  "ITC-360",
+    "model":  "ITC-360",
+    "category":  "Torno convencional",
+    "filter":  "itc",
+    "image":  "catalog/portal-vendas/265.webp",
+    "gallery":  [
+                    "catalog/portal-vendas/265.webp"
+                ],
+    "tag":  "LINHA ITC",
+    "headline":  "Torno convencional",
+    "description":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITC-360.",
+    "descriptionFull":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITC-360.",
+    "features":  [
+
+                 ],
+    "specs":  [
+                  [
+                      "Modelo",
+                      "ITC-360"
+                  ],
+                  [
+                      "Categoria",
+                      "Torno convencional"
+                  ]
+              ],
+    "stats":  [
+                  [
+                      "ITC-360",
+                      "Modelo"
+                  ],
+                  [
+                      "Torno convencional",
+                      "Categoria"
+                  ]
+              ],
+    "source":  "https://vendas.intercnc.com.br/"
+},
+{
+    "id":  "itc-660",
+    "name":  "ITC-660",
+    "model":  "ITC-660",
+    "category":  "Torno convencional",
+    "filter":  "itc",
+    "image":  "catalog/portal-vendas/275.webp",
+    "gallery":  [
+                    "catalog/portal-vendas/275.webp"
+                ],
+    "tag":  "LINHA ITC",
+    "headline":  "Torno convencional",
+    "description":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITC-660.",
+    "descriptionFull":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITC-660.",
+    "features":  [
+
+                 ],
+    "specs":  [
+                  [
+                      "Modelo",
+                      "ITC-660"
+                  ],
+                  [
+                      "Categoria",
+                      "Torno convencional"
+                  ]
+              ],
+    "stats":  [
+                  [
+                      "ITC-660",
+                      "Modelo"
+                  ],
+                  [
+                      "Torno convencional",
+                      "Categoria"
+                  ]
+              ],
+    "source":  "https://vendas.intercnc.com.br/"
+},
+{
+    "id":  "itdc600",
+    "name":  "ITDC600",
+    "model":  "ITDC600",
+    "category":  "Centro de usinagem",
+    "filter":  "itdc",
+    "image":  "catalog/portal-vendas/itdc-600-527c9a33a3.webp",
+    "gallery":  [
+                    "catalog/portal-vendas/itdc-600-527c9a33a3.webp"
+                ],
+    "tag":  "LINHA ITDC",
+    "headline":  "Centro de usinagem",
+    "description":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITDC600.",
+    "descriptionFull":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITDC600.",
+    "features":  [
+
+                 ],
+    "specs":  [
+                  [
+                      "Modelo",
+                      "ITDC600"
+                  ],
+                  [
+                      "Categoria",
+                      "Centro de usinagem"
+                  ]
+              ],
+    "stats":  [
+                  [
+                      "ITDC600",
+                      "Modelo"
+                  ],
+                  [
+                      "Centro de usinagem",
+                      "Categoria"
+                  ]
+              ],
+    "source":  "https://vendas.intercnc.com.br/"
+},
+{
+    "id":  "eletroeros-o-a-fio-de-molibid-nio",
+    "name":  "Eletroerosão a Fio de Molibidênio",
+    "model":  "Eletroerosão a Fio de Molibidênio",
+    "category":  "Eletroerosão",
+    "filter":  "eletroeros",
+    "image":  "catalog/portal-vendas/921.webp",
+    "gallery":  [
+                    "catalog/portal-vendas/921.webp"
+                ],
+    "tag":  "ELETROEROSÃO",
+    "headline":  "Eletroerosão",
+    "description":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo Eletroerosão a Fio de Molibidênio.",
+    "descriptionFull":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo Eletroerosão a Fio de Molibidênio.",
+    "features":  [
+
+                 ],
+    "specs":  [
+                  [
+                      "Modelo",
+                      "Eletroerosão a Fio de Molibidênio"
+                  ],
+                  [
+                      "Categoria",
+                      "Eletroerosão"
+                  ]
+              ],
+    "stats":  [
+                  [
+                      "Eletroerosão a Fio de Molibidênio",
+                      "Modelo"
+                  ],
+                  [
+                      "Eletroerosão",
+                      "Categoria"
+                  ]
+              ],
+    "source":  "https://vendas.intercnc.com.br/"
+},
+{
+    "id":  "itmp-3220",
+    "name":  "ITMP-3220",
+    "model":  "ITMP-3220",
+    "category":  "Portal CNC",
+    "filter":  "itmp",
+    "image":  "catalog/portal-vendas/itmp3220-conceito.webp",
+    "gallery":  [
+                    "catalog/portal-vendas/itmp3220-conceito.webp"
+                ],
+    "tag":  "LINHA ITMP",
+    "headline":  "Portal CNC",
+    "description":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITMP-3220.",
+    "descriptionFull":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo ITMP-3220.",
+    "features":  [
+
+                 ],
+    "specs":  [
+                  [
+                      "Modelo",
+                      "ITMP-3220"
+                  ],
+                  [
+                      "Categoria",
+                      "Portal CNC"
+                  ]
+              ],
+    "stats":  [
+                  [
+                      "ITMP-3220",
+                      "Modelo"
+                  ],
+                  [
+                      "Portal CNC",
+                      "Categoria"
+                  ]
+              ],
+    "source":  "https://vendas.intercnc.com.br/"
+},
+{
+    "id":  "z3050-1600",
+    "name":  "Z3050 �? 1600",
+    "model":  "Z3050 �? 1600",
+    "category":  "Furadeira radial",
+    "filter":  "z",
+    "image":  "catalog/portal-vendas/z3050-1600.webp",
+    "gallery":  [
+                    "catalog/portal-vendas/z3050-1600.webp"
+                ],
+    "tag":  "FURADEIRAS RADIAIS",
+    "headline":  "Furadeira radial",
+    "description":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo Z3050 �? 1600.",
+    "descriptionFull":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo Z3050 �? 1600.",
+    "features":  [
+
+                 ],
+    "specs":  [
+                  [
+                      "Modelo",
+                      "Z3050 �? 1600"
+                  ],
+                  [
+                      "Categoria",
+                      "Furadeira radial"
+                  ]
+              ],
+    "stats":  [
+                  [
+                      "Z3050 �? 1600",
+                      "Modelo"
+                  ],
+                  [
+                      "Furadeira radial",
+                      "Categoria"
+                  ]
+              ],
+    "source":  "https://vendas.intercnc.com.br/"
+},
+{
+    "id":  "hsg-c3015",
+    "name":  "HSG C3015",
+    "model":  "HSG C3015",
+    "category":  "Corte laser",
+    "filter":  "hsg",
+    "image":  "catalog/portal-vendas/hsg-c-series.webp",
+    "gallery":  [
+                    "catalog/portal-vendas/hsg-c-series.webp"
+                ],
+    "tag":  "LINHA HSG",
+    "headline":  "Corte laser",
+    "description":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo HSG C3015.",
+    "descriptionFull":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo HSG C3015.",
+    "features":  [
+
+                 ],
+    "specs":  [
+                  [
+                      "Modelo",
+                      "HSG C3015"
+                  ],
+                  [
+                      "Categoria",
+                      "Corte laser"
+                  ]
+              ],
+    "stats":  [
+                  [
+                      "HSG C3015",
+                      "Modelo"
+                  ],
+                  [
+                      "Corte laser",
+                      "Categoria"
+                  ]
+              ],
+    "source":  "https://vendas.intercnc.com.br/"
+},
+{
+    "id":  "hsg-c6015",
+    "name":  "HSG C6015",
+    "model":  "HSG C6015",
+    "category":  "Corte laser",
+    "filter":  "hsg",
+    "image":  "catalog/portal-vendas/hsg-c-series.webp",
+    "gallery":  [
+                    "catalog/portal-vendas/hsg-c-series.webp"
+                ],
+    "tag":  "LINHA HSG",
+    "headline":  "Corte laser",
+    "description":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo HSG C6015.",
+    "descriptionFull":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo HSG C6015.",
+    "features":  [
+
+                 ],
+    "specs":  [
+                  [
+                      "Modelo",
+                      "HSG C6015"
+                  ],
+                  [
+                      "Categoria",
+                      "Corte laser"
+                  ]
+              ],
+    "stats":  [
+                  [
+                      "HSG C6015",
+                      "Modelo"
+                  ],
+                  [
+                      "Corte laser",
+                      "Categoria"
+                  ]
+              ],
+    "source":  "https://vendas.intercnc.com.br/"
+},
+{
+    "id":  "hsg-g3015x",
+    "name":  "HSG G3015X",
+    "model":  "HSG G3015X",
+    "category":  "Corte laser",
+    "filter":  "hsg",
+    "image":  "catalog/portal-vendas/hsg-gx-series.webp",
+    "gallery":  [
+                    "catalog/portal-vendas/hsg-gx-series.webp"
+                ],
+    "tag":  "LINHA HSG",
+    "headline":  "Corte laser",
+    "description":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo HSG G3015X.",
+    "descriptionFull":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo HSG G3015X.",
+    "features":  [
+
+                 ],
+    "specs":  [
+                  [
+                      "Modelo",
+                      "HSG G3015X"
+                  ],
+                  [
+                      "Categoria",
+                      "Corte laser"
+                  ]
+              ],
+    "stats":  [
+                  [
+                      "HSG G3015X",
+                      "Modelo"
+                  ],
+                  [
+                      "Corte laser",
+                      "Categoria"
+                  ]
+              ],
+    "source":  "https://vendas.intercnc.com.br/"
+},
+{
+    "id":  "hsg-g3015h",
+    "name":  "HSG G3015H",
+    "model":  "HSG G3015H",
+    "category":  "Corte laser",
+    "filter":  "hsg",
+    "image":  "catalog/portal-vendas/hsg-gh-series.webp",
+    "gallery":  [
+                    "catalog/portal-vendas/hsg-gh-series.webp"
+                ],
+    "tag":  "LINHA HSG",
+    "headline":  "Corte laser",
+    "description":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo HSG G3015H.",
+    "descriptionFull":  "Consulte nossa equipe para conhecer as configurações e a disponibilidade do modelo HSG G3015H.",
+    "features":  [
+
+                 ],
+    "specs":  [
+                  [
+                      "Modelo",
+                      "HSG G3015H"
+                  ],
+                  [
+                      "Categoria",
+                      "Corte laser"
+                  ]
+              ],
+    "stats":  [
+                  [
+                      "HSG G3015H",
+                      "Modelo"
+                  ],
+                  [
+                      "Corte laser",
+                      "Categoria"
+                  ]
+              ],
+    "source":  "https://vendas.intercnc.com.br/"
+}
 ];
-const categories = [["itmc","Linha ITMC","catalog/portal-vendas/itmc-800-16a471ce21.webp"],["itb","Linha ITB","catalog/portal-vendas/itb-150-6fe037ddbe.webp"],["itbt","Linha ITBT","catalog/portal-vendas/itbt500-8e83b42a03.webp"],["itx","Linha ITX","catalog/portal-vendas/itx-150-dd3dd546fe.webp"]];
+const categories = [["itmc","Linha ITMC","catalog/portal-vendas/itmc-800-16a471ce21.webp"],["itb","Linha ITB","catalog/portal-vendas/itb-150-6fe037ddbe.webp"],["itbt","Linha ITBT","catalog/portal-vendas/itbt500-8e83b42a03.webp"],["itx","Linha ITX","catalog/portal-vendas/itx-150-dd3dd546fe.webp"],["itv","Linha ITV","catalog/portal-vendas/1439.webp","Torno CNC vertical"],["itr","Linha ITR","catalog/portal-vendas/1447.webp","Retífica"],["itc","Linha ITC","catalog/portal-vendas/1481.webp","Torno convencional"],["itf","Linha ITF","catalog/portal-vendas/203.webp","Fresadora convencional"],["itmp","Linha ITMP","catalog/portal-vendas/2033.webp","Portal CNC"],["au","Outros equipamentos","catalog/outros-equipamentos.png","Equipamentos"],["itdc","Linha ITDC","catalog/portal-vendas/itdc-600-527c9a33a3.webp","Centro de usinagem"],["eletroeros","Eletroerosão","catalog/portal-vendas/921.webp","Eletroerosão"],["z","Furadeiras radiais","catalog/portal-vendas/z3050-1600.webp","Furadeira radial"],["hsg","Linha HSG","catalog/portal-vendas/hsg-c-series.webp","Corte laser"],["cobot","Automações","catalog/automacoes.png","Automação / Cobot"]];
